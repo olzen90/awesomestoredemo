@@ -19,7 +19,64 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-11-29T00:15:23+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10062
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "6c2c4d72322d",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "6c2c4d72322d",
+            "email": "luke.skywalker.recommendations-2026-11-29-381@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6c2c4d72322d",
+            "url": "https://olzen90.github.io/awesomestoredemo/category/bottoms",
+            "category": "103"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 103,
+            "visitor": "6c2c4d72322d",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "6c2c4d72322d",
+            "product": 10062,
+            "n": 10,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6c2c4d72322d",
+            "url": "https://olzen90.github.io/awesomestoredemo/product/ridge-olive-trouser-10062",
+            "product": "10062"
+          },
+          {
+            "api": "log/product",
+            "visitor": "6c2c4d72322d",
+            "product": "10062"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-11-29T01:39:07.986602+01:00"
     },
     {
       "id": "demo-2026-11-29-0018",
@@ -30,7 +87,64 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-11-29T01:02:39+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "slow-morning",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "4de48e6b69de",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "4de48e6b69de",
+            "email": "ellen.ripley.search-2026-11-29-18@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "4de48e6b69de",
+            "url": "https://olzen90.github.io/awesomestoredemo/category/bath-body",
+            "category": "601"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "4de48e6b69de",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=morrow+house+bath+towel"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "4de48e6b69de",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "morrow house bath towel"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-11-29T01:39:07.986602+01:00"
     },
     {
       "id": "demo-2026-11-29-0247",
@@ -41,7 +155,146 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-11-29T01:07:33+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "search",
+        "clicked_ids": [
+          10049
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "69df417afd9e",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "69df417afd9e",
+            "email": "neo.search-2026-11-29-247@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "69df417afd9e",
+            "url": "https://olzen90.github.io/awesomestoredemo/category/tops",
+            "category": "102"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "69df417afd9e",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "sofa"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "69df417afd9e",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=chalk+long+sleeve"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "69df417afd9e",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "chalk long sleeve"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "69df417afd9e",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=long+sleeve"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "69df417afd9e",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "long sleeve"
+          },
+          {
+            "api": "log/click",
+            "visitor": "69df417afd9e",
+            "product": 10049,
+            "n": 2,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "69df417afd9e",
+            "url": "https://olzen90.github.io/awesomestoredemo/product/core-chalk-long-sleeve-10049",
+            "product": "10049"
+          },
+          {
+            "api": "log/product",
+            "visitor": "69df417afd9e",
+            "product": "10049"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-11-29T01:39:07.986602+01:00"
     },
     {
       "id": "demo-2026-11-29-0383",
@@ -52,7 +305,27 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-11-29T01:13:23+01:00",
-      "status": "in_progress"
+      "status": "needs_review",
+      "attempt_events": [
+        {
+          "api": "log/pageview",
+          "visitor": "2b44d31ad706",
+          "url": "https://olzen90.github.io/awesomestoredemo/"
+        },
+        {
+          "api": "log/email",
+          "visitor": "2b44d31ad706",
+          "email": "luke.skywalker.email-2026-11-29-383@example.com"
+        },
+        {
+          "api": "log/pageview",
+          "visitor": "2b44d31ad706",
+          "url": "https://olzen90.github.io/awesomestoredemo/category/tops",
+          "category": "102"
+        }
+      ],
+      "error": "Email click did not return a tracking redirect",
+      "processed_at": "2026-11-29T01:39:07.986602+01:00"
     },
     {
       "id": "demo-2026-11-29-search-0014",
