@@ -56,4 +56,5 @@ if (receipt && order?.items?.length) {
 	receipt.querySelector("#order-data")!.textContent = JSON.stringify(orderData).replace(/</g, "\\u003c");
 	document.querySelector<HTMLElement>("[data-no-order]")!.hidden = true;
 	receipt.hidden = false;
+	document.dispatchEvent(new Event("awesome-store:receipt-ready"));
 }

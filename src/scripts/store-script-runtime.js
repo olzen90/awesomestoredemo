@@ -62,13 +62,22 @@ function installStoreScripts(storageKey, checkoutPath, cartPath) {
 		if (!items.length) return null;
 		const subtotalCents = items.reduce((sum, item) => sum + Math.round(item.price * 100) * item.quantity, 0);
 		const deliveryCents = subtotalCents >= 7500 ? 0 : 495;
-		// Order IDs must also work over HTTP while the custom domain's TLS is pending.
-		const randomBytes = crypto.getRandomValues(new Uint8Array(16));
-		const orderSuffix = Array.from(randomBytes, (byte) => byte.toString(16).padStart(2, "0")).join("").toUpperCase();
+		const createdAt = new Date();
+		const dateParts = new Intl.DateTimeFormat("en-CA", {
+			timeZone: "Europe/Copenhagen", year: "numeric", month: "2-digit", day: "2-digit",
+		}).formatToParts(createdAt);
+		const date = ["year", "month", "day"].map((part) => dateParts.find(({ type }) => type === part).value).join("-");
+		// Keep browser checkouts in a separate range from scheduled simulator orders.
+		const sequenceKey = storageKey + ":order-sequence";
+		const [previousDate, previousNumber] = (localStorage.getItem(sequenceKey) || "").split(":");
+		const number = previousDate === date
+			? 1000 + (Number(previousNumber) - 1000 + 1) % 9000
+			: 1000 + crypto.getRandomValues(new Uint32Array(1))[0] % 9000;
+		localStorage.setItem(sequenceKey, `${date}:${number}`);
 		const order = {
-			id: "AS-" + orderSuffix,
+			id: `demo-${date}-${number}`,
 			email: "shopper@awesomestore.example",
-			createdAt: new Date().toISOString(),
+			createdAt: createdAt.toISOString(),
 			currency: "EUR",
 			items,
 			products: items.map(({ id, quantity, price }) => ({ id, quantity, price })),
@@ -124,16 +133,28 @@ function installStoreScripts(storageKey, checkoutPath, cartPath) {
 		}
 		if (order?.products?.length) window.awesomeStoreOrder = order;
 		if (checkout && newOrder) {
-			// Initialize sales explicitly because the snippet is mounted dynamically.
 			const mount = document.createElement("div");
 			mount.id = "store-checkout-scripts";
 			mount.hidden = true;
-			document.addEventListener("DOMContentLoaded", async () => {
+			// The receipt module fires this after populating the DOM and before DOMContentLoaded.
+			document.addEventListener("awesome-store:receipt-ready", async () => {
 				await headerReady;
 				document.body.append(mount);
 				await insertSnippet(checkout, mount, order);
-				if (mount.querySelector(".store-checkout-sale") && typeof window.Clerk === "function") {
-					window.Clerk("content", "#store-checkout-scripts .store-checkout-sale");
+				for (const sale of mount.querySelectorAll(".store-checkout-sale")) {
+					try {
+						const products = JSON.parse(sale.dataset.products || "[]");
+						if (!sale.dataset.sale || !Array.isArray(products) || !products.length || typeof window.Clerk !== "function") {
+							console.warn("Sales tracking requires Clerk.js, an order ID, and at least one product.");
+							continue;
+						}
+						const payload = { sale: sale.dataset.sale, products };
+						if (sale.dataset.email) payload.email = sale.dataset.email;
+						if (sale.dataset.customer) payload.customer = sale.dataset.customer;
+						window.Clerk("call", "log/sale", payload);
+					} catch (error) {
+						console.error("Could not run sales tracking from the saved checkout snippet.", error);
+					}
 				}
 			}, { once: true });
 		}
