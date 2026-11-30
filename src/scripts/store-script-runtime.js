@@ -1,5 +1,5 @@
 // Runs in the document head so saved scripts are installed before page content.
-function installStoreScripts(storageKey, checkoutPath) {
+function installStoreScripts(storageKey, checkoutPath, cartPath) {
 	let settings;
 	try {
 		settings = JSON.parse(localStorage.getItem(storageKey) || "{}");
@@ -10,7 +10,8 @@ function installStoreScripts(storageKey, checkoutPath) {
 	const pendingKey = storageKey + ":pending-order";
 	const receiptKey = storageKey + ":receipt";
 	const cartKey = "awesome-store-cart";
-	const isConfirmation = location.pathname.replace(/\/$/, "") === checkoutPath.replace(/\/$/, "");
+	const normalizePath = (path) => path.replace(/\/$/, "");
+	const isConfirmation = normalizePath(location.pathname) === normalizePath(checkoutPath);
 
 	async function insertSnippet(source, target, order) {
 		const template = document.createElement("template");
@@ -51,37 +52,43 @@ function installStoreScripts(storageKey, checkoutPath) {
 	const checkout = typeof settings?.checkout === "string" ? settings.checkout.trim() : "";
 	const headerReady = header ? insertSnippet(header, document.head) : Promise.resolve();
 
-	if (!isConfirmation) {
+	function snapshotCart() {
+		const cartSource = localStorage.getItem(cartKey);
+		const cart = JSON.parse(cartSource || "[]");
+		const items = cart.filter((item) => item &&
+			Number.isSafeInteger(item.id) && item.id > 0 && Number.isSafeInteger(item.quantity) &&
+			item.quantity > 0 && Number.isFinite(item.price) && item.price >= 0)
+			.map(({ id, quantity, price, name, image }) => ({ id, quantity, price, name, image }));
+		if (!items.length) return null;
+		const subtotalCents = items.reduce((sum, item) => sum + Math.round(item.price * 100) * item.quantity, 0);
+		const deliveryCents = subtotalCents >= 7500 ? 0 : 495;
+		const order = {
+			id: "AS-" + crypto.randomUUID().toUpperCase(),
+			email: "shopper@awesomestore.example",
+			createdAt: new Date().toISOString(),
+			currency: "EUR",
+			items,
+			products: items.map(({ id, quantity, price }) => ({ id, quantity, price })),
+			subtotal: subtotalCents / 100,
+			delivery: deliveryCents / 100,
+			total: (subtotalCents + deliveryCents) / 100,
+		};
+		return { order, cartSource };
+	}
+
+	if (normalizePath(location.pathname) === normalizePath(cartPath)) {
 		document.addEventListener("click", (event) => {
 			const link = event.target instanceof Element && event.target.closest("[data-checkout-link]");
 			if (!link || link.getAttribute("aria-disabled") === "true" || event.defaultPrevented ||
 				event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 			try {
 				sessionStorage.removeItem(pendingKey);
-				const cartSource = localStorage.getItem(cartKey);
-				const cart = JSON.parse(cartSource || "[]");
-				const items = cart.filter((item) => item &&
-					Number.isSafeInteger(item.id) && item.id > 0 && Number.isSafeInteger(item.quantity) &&
-					item.quantity > 0 && Number.isFinite(item.price) && item.price >= 0)
-					.map(({ id, quantity, price, name, image }) => ({ id, quantity, price, name, image }));
-				if (!items.length) {
+				const pending = snapshotCart();
+				if (!pending) {
 					event.preventDefault();
 					return;
 				}
-				const subtotalCents = items.reduce((sum, item) => sum + Math.round(item.price * 100) * item.quantity, 0);
-				const deliveryCents = subtotalCents >= 7500 ? 0 : 495;
-				const order = {
-					id: "AS-" + crypto.randomUUID().toUpperCase(),
-					email: "shopper@awesomestore.example",
-					createdAt: new Date().toISOString(),
-					currency: "EUR",
-					items,
-					products: items.map(({ id, quantity, price }) => ({ id, quantity, price })),
-					subtotal: subtotalCents / 100,
-					delivery: deliveryCents / 100,
-					total: (subtotalCents + deliveryCents) / 100,
-				};
-				sessionStorage.setItem(pendingKey, JSON.stringify({ order, cartSource }));
+				sessionStorage.setItem(pendingKey, JSON.stringify(pending));
 			} catch {
 				// Checkout remains usable when storage is unavailable.
 			}
@@ -92,7 +99,14 @@ function installStoreScripts(storageKey, checkoutPath) {
 		let order;
 		let newOrder = false;
 		try {
-			const pending = JSON.parse(sessionStorage.getItem(pendingKey) || "null");
+			let pending = JSON.parse(sessionStorage.getItem(pendingKey) || "null");
+			const referrer = document.referrer ? new URL(document.referrer) : null;
+			const navigation = performance.getEntriesByType("navigation")[0];
+			// A cached cart page may navigate without saving a checkout snapshot.
+			if (!pending?.order?.products?.length && navigation?.type === "navigate" &&
+				referrer?.origin === location.origin && normalizePath(referrer.pathname) === normalizePath(cartPath)) {
+				pending = snapshotCart();
+			}
 			if (pending?.order?.products?.length) {
 				order = pending.order;
 				sessionStorage.setItem(receiptKey, JSON.stringify(order));

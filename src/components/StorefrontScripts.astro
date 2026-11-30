@@ -3,9 +3,10 @@ import { STORE_SCRIPTS_KEY } from "../lib/store-script-settings";
 import { sitePath } from "../lib/site";
 import runtime from "../scripts/store-script-runtime.js?raw";
 const checkoutPath = sitePath("/checkout/success");
+const cartPath = sitePath("/cart");
 ---
 
 <script is:inline set:html={runtime}></script>
-<script is:inline define:vars={{ storageKey: STORE_SCRIPTS_KEY, checkoutPath }}>
-	installStoreScripts(storageKey, checkoutPath);
+<script is:inline define:vars={{ storageKey: STORE_SCRIPTS_KEY, checkoutPath, cartPath }}>
+	installStoreScripts(storageKey, checkoutPath, cartPath);
 </script>
