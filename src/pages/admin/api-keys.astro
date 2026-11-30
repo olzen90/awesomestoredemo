@@ -1,0 +1,44 @@
+---
+import AdminLayout from "../../layouts/AdminLayout.astro";
+import { sitePath } from "../../lib/site";
+---
+
+<AdminLayout title="API keys">
+	<p class="breadcrumb">Settings / Developers</p>
+	<h1>API keys</h1>
+	<p class="intro">Connect your tools to Awesome Store. Create a key to use when setting up your webshop integration.</p>
+	<div class="demo-note"><strong>A safe place to try the full setup.</strong> This is a mock admin, with no sign-in required. Keys are managed only in this browser. Creation and revocation are simulated; the public demo API does not validate keys.</div>
+	<noscript><p class="error">Enable JavaScript to create and manage demo API keys.</p></noscript>
+	<p id="storage-error" class="error" role="alert" hidden></p>
+	<section class="panel" aria-labelledby="create-heading">
+		<div class="section-heading"><span class="step" aria-hidden="true">1</span><div><h2 id="create-heading">Create an API key</h2><p>Give it a name so you can recognize the integration later.</p></div></div>
+		<form id="create-key-form" novalidate>
+			<label for="key-name">Key name</label>
+			<p id="name-help" class="help">For example, “Feed integration”. Up to 80 characters.</p>
+			<div class="create-row"><input id="key-name" name="name" maxlength="80" required autocomplete="off" aria-describedby="name-help name-error" placeholder="Feed integration" /><button type="submit">Create API key</button></div>
+			<p id="name-error" class="error" role="alert" hidden></p>
+		</form>
+		<div class="permissions"><strong>Read-only access</strong><span>Products · Categories · Orders · Pages · Customers</span></div>
+	</section>
+	<section id="new-key-panel" class="panel key-result" aria-labelledby="new-key-heading" hidden>
+		<h2 id="new-key-heading" tabindex="-1">Your API key is ready</h2>
+		<p>Copy it now. The full key is shown once and is not saved in your browser’s key list.</p>
+		<label for="new-api-key">API key</label>
+		<div class="create-row"><input id="new-api-key" readonly spellcheck="false" autocomplete="off" /><button id="copy-key" type="button">Copy key</button></div>
+		<p id="copy-status" role="status" aria-live="polite"></p>
+		<p>In your integration, use this key as the <code>API_KEY</code> query parameter on every request.</p>
+		<div class="result-actions"><a id="test-request" data-url={sitePath("/api/v1/products/")} class="secondary" target="_blank" rel="noopener">Open products request <span aria-hidden="true">↗</span></a><a href={sitePath("/api/docs/#authentication")}>Read the Python setup guide</a><button id="dismiss-key" class="secondary" type="button">I’ve saved my key</button></div>
+	</section>
+	<section class="panel" aria-labelledby="keys-heading">
+		<div class="section-heading list-heading"><div><h2 id="keys-heading">Your keys</h2><p>Only key names, prefixes and dates are saved on this device.</p></div><span id="key-count" class="count">0 active</span></div>
+		<p id="keys-empty" class="empty">No API keys yet. Create your first key above to connect an integration.</p>
+		<ul id="key-list" aria-label="API keys"></ul>
+		<p id="action-status" role="status" aria-live="polite"></p>
+	</section>
+	<section class="next-step" aria-labelledby="next-heading"><span class="step" aria-hidden="true">2</span><div><h2 id="next-heading">Connect your integration</h2><p>Copy your API key into the integration’s credential field, then point it at the resource URLs in the <a href={sitePath("/api/docs/")}>API documentation</a>. All five resources are available with read-only GET requests.</p></div></section>
+	<Fragment slot="after-main">
+		<dialog id="revoke-dialog" aria-labelledby="revoke-heading" aria-describedby="revoke-description"><form method="dialog"><h2 id="revoke-heading">Revoke this demo key?</h2><p id="revoke-description"></p><p>This marks the key as revoked in this browser. The static API will still accept requests with any key.</p><div class="dialog-actions"><button value="cancel" class="secondary" autofocus>Keep key</button><button value="confirm" class="danger">Revoke demo key</button></div></form></dialog>
+		<dialog id="delete-dialog" aria-labelledby="delete-heading" aria-describedby="delete-description"><form method="dialog"><h2 id="delete-heading">Delete this API key?</h2><p id="delete-description"></p><p>Deleting a key removes its saved details. Authentication on the static API remains simulated.</p><div class="dialog-actions"><button value="cancel" class="secondary" autofocus>Keep key</button><button value="confirm" class="danger">Delete API key</button></div></form></dialog>
+		<script src="../../scripts/admin-api-keys.ts"></script>
+	</Fragment>
+</AdminLayout>

@@ -21,7 +21,7 @@ In the Clerk feeds, `color` is normalized to a list of simple color names, such 
 
 ## Clerk.js and injection context
 
-The shared layout adds the Clerk.js loader immediately before the closing `</head>` tag. It uses `PUBLIC_CLERK_API_KEY` when provided and falls back to the demo publishable key used for this example.
+To install Clerk.js, paste the full snippet into **Admin → Storefront → Header scripts**, then save and reload the storefront. Settings are stored in the current browser for this site.
 
 The pages include simple, neutral context markers that represent ordinary webshop HTML. They are intentionally not named after any integration:
 
@@ -36,7 +36,7 @@ The cart marker is updated whenever the local cart changes. It exposes comma-sep
 
 ## Optional Clerk configuration
 
-Copy `.env.example` to `.env` and set `PUBLIC_CLERK_API_KEY` to enable Clerk.js in the browser. Set `PUBLIC_SITE_URL` to the deployed site origin when the feeds need to be imported from a hosted URL.
+Set `PUBLIC_SITE_URL` to the deployed site origin when the feeds need to be imported from a hosted URL.
 
 ## GitHub Pages
 

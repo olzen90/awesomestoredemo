@@ -15,8 +15,8 @@ for (const resource of resources) {
 assert(docs.includes("Instructions for AI agents, including Ask:"));
 assert(docs.includes("Do not omit authentication"));
 assert(docs.includes("text/html"));
-assert(docs.includes("/admin/"), "Documentation must link to the mock key administration page");
-const admin = await readFile(new URL("../dist/admin/index.html", import.meta.url), "utf8");
+assert(docs.includes("/admin/api-keys/"), "Documentation must link to the mock key administration page");
+const admin = await readFile(new URL("../dist/admin/api-keys/index.html", import.meta.url), "utf8");
 assert(admin.includes('id="create-key-form"'));
 assert(admin.includes('id="revoke-dialog"'));
 assert(admin.includes('id="delete-dialog"'));
