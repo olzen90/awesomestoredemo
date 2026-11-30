@@ -62,8 +62,11 @@ function installStoreScripts(storageKey, checkoutPath, cartPath) {
 		if (!items.length) return null;
 		const subtotalCents = items.reduce((sum, item) => sum + Math.round(item.price * 100) * item.quantity, 0);
 		const deliveryCents = subtotalCents >= 7500 ? 0 : 495;
+		// Order IDs must also work over HTTP while the custom domain's TLS is pending.
+		const randomBytes = crypto.getRandomValues(new Uint8Array(16));
+		const orderSuffix = Array.from(randomBytes, (byte) => byte.toString(16).padStart(2, "0")).join("").toUpperCase();
 		const order = {
-			id: "AS-" + crypto.randomUUID().toUpperCase(),
+			id: "AS-" + orderSuffix,
 			email: "shopper@awesomestore.example",
 			createdAt: new Date().toISOString(),
 			currency: "EUR",
