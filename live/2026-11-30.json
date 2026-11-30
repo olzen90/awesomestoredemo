@@ -19,8 +19,88 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-11-30T00:03:11+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "slow-morning",
+        "channel": "search",
+        "clicked_ids": [
+          10389
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "dc0fbfe8035e",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "dc0fbfe8035e",
+            "email": "luke.skywalker.search-2026-11-30-5@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "dc0fbfe8035e",
+            "url": "https://olzen90.github.io/awesomestoredemo/category/movement",
+            "category": "602"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "dc0fbfe8035e",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=cobalt+stretch+strap"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "dc0fbfe8035e",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "cobalt stretch strap"
+          },
+          {
+            "api": "log/click",
+            "visitor": "dc0fbfe8035e",
+            "product": 10389,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "dc0fbfe8035e",
+            "url": "https://olzen90.github.io/awesomestoredemo/product/pace-cobalt-stretch-strap-10389",
+            "product": "10389"
+          },
+          {
+            "api": "log/product",
+            "visitor": "dc0fbfe8035e",
+            "product": "10389"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-11-30T01:14:59.820657+01:00"
     },
     {
       "id": "demo-2026-11-30-0176",
@@ -31,7 +111,119 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-11-30T01:03:00+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "search",
+        "clicked_ids": [
+          10167
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "5551e88aac72",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "5551e88aac72",
+            "email": "ellen.ripley.search-2026-11-30-176@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "5551e88aac72",
+            "url": "https://olzen90.github.io/awesomestoredemo/category/bags",
+            "category": "301"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "5551e88aac72",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=groundwork+tote"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "5551e88aac72",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "groundwork tote"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "5551e88aac72",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=tote"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "5551e88aac72",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "tote"
+          },
+          {
+            "api": "log/click",
+            "visitor": "5551e88aac72",
+            "product": 10167,
+            "n": 9,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "5551e88aac72",
+            "url": "https://olzen90.github.io/awesomestoredemo/product/transit-natural-tote-edition-2-10167",
+            "product": "10167"
+          },
+          {
+            "api": "log/product",
+            "visitor": "5551e88aac72",
+            "product": "10167"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-11-30T01:14:59.820657+01:00"
     },
     {
       "id": "demo-2026-11-30-0160",
