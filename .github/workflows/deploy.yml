@@ -20,14 +20,17 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v7
+      - name: Read GitHub Pages site settings
+        id: pages
+        uses: actions/configure-pages@v6
       - name: Build and upload the Astro site
         uses: withastro/action@v6
         with:
           node-version: 22.23.2
           build-cmd: npm run build:verify
         env:
-          PUBLIC_SITE_URL: https://olzen90.github.io/awesomestoredemo
-          PUBLIC_BASE_PATH: /awesomestoredemo
+          PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           PUBLIC_CLERK_API_KEY: ${{ vars.PUBLIC_CLERK_API_KEY }}
 
   deploy:
