@@ -124,7 +124,7 @@ button { cursor: pointer; }
 .add-button { margin-top: 10px; }
 .add-button span { margin-left: 4px; font-size: 16px; line-height: 0; }
 
-.split-banner { display: grid; grid-template-columns: 1fr 1fr; margin: 6px 0 86px; background: var(--ink); color: #fff; }
+.split-banner { display: grid; grid-template-columns: 1fr 1fr; margin-block: 6px 86px; background: var(--ink); color: #fff; }
 .split-banner > div { padding: 40px; }
 .split-banner > div:last-child { display: flex; flex-direction: column; justify-content: space-between; background: var(--blue); }
 .split-banner h2 { max-width: 440px; margin: 0; font-size: clamp(2rem, 3vw, 3.2rem); line-height: .98; letter-spacing: -.07em; }
