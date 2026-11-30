@@ -13,7 +13,7 @@ import AdminLayout from "../../layouts/AdminLayout.astro";
 			<p id="header-help" class="help">Paste one or more complete script tags. Save, then open or reload the storefront to run them in the page head. Clear the field and save to remove them.</p>
 			<textarea id="header-scripts" rows="7" maxlength="50000" spellcheck="false" aria-describedby="header-help script-message"></textarea>
 			<label for="checkout-scripts">Order confirmation scripts</label>
-			<p id="checkout-help" class="help">Runs after checkout from a cart with products. Paste script tags or a tracking span. In a tracking span use <code>{"{{order_id}}"}</code> and <code>{"{{order_products}}"}</code> for the order ID and line items. Scripts can read <code>window.awesomeStoreOrder</code>.</p>
+			<p id="checkout-help" class="help">Runs after checkout from a cart with products. Paste script tags or a tracking span. In a tracking span use <code>{"{{order_id}}"}</code>, <code>{"{{order_products}}"}</code> and <code>{"{{order_email}}"}</code> for the order ID, line items and mock email. Scripts can read <code>window.awesomeStoreOrder</code>.</p>
 			<textarea id="checkout-scripts" rows="7" maxlength="50000" spellcheck="false" aria-describedby="checkout-help script-message"></textarea>
 			<button type="submit">Save scripts</button>
 			<p id="script-message" role="status"></p>

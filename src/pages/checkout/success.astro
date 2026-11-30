@@ -3,8 +3,81 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { sitePath } from "../../lib/site";
 ---
 
-<BaseLayout title="Order confirmed — Awesome Store" description="A checkout confirmation from Awesome Store.">
-	<section class="shell success-page">
-		<div class="success-card"><p class="banner-kicker">Order confirmed</p><h1>That’s a wrap.</h1><p>Thanks for your order. We’ll send a dispatch note as soon as your pieces leave the studio.</p><a class="button" href={sitePath("/")}>Back to Awesome Store <span aria-hidden="true">↗</span></a></div>
+<BaseLayout title="Order confirmation — Awesome Store" description="Review your Awesome Store order.">
+	<section class="shell receipt-page">
+		<div data-no-order>
+			<h1>Order confirmation</h1>
+			<p>Complete checkout to see your order details here.</p>
+			<a class="button" href={sitePath("/cart")}>Back to cart</a>
+		</div>
+		<article id="order-receipt" hidden>
+			<header class="receipt-header">
+				<p class="eyebrow">Order confirmed</p>
+				<h1>Thanks for your order.</h1>
+				<p>Your order is ready to review below.</p>
+				<dl class="order-details">
+					<div><dt>Order number</dt><dd data-order-field="id"></dd></div>
+					<div><dt>Order date</dt><dd><time data-order-date></time></dd></div>
+					<div><dt>Contact email</dt><dd data-order-field="email"></dd></div>
+				</dl>
+			</header>
+			<div class="receipt-grid">
+				<section class="receipt-panel" aria-labelledby="items-heading">
+					<h2 id="items-heading">Items ordered</h2>
+					<ul class="receipt-items" data-receipt-items></ul>
+					<template id="receipt-item-template">
+						<li class="receipt-item">
+							<img width="72" height="72" alt="" />
+							<div>
+								<h3 data-item-name></h3>
+								<p>Quantity <span data-item-quantity></span> · <span data-item-unit-price></span> each</p>
+							</div>
+							<strong data-item-total></strong>
+						</li>
+					</template>
+				</section>
+				<aside class="receipt-panel totals" aria-labelledby="summary-heading">
+					<h2 id="summary-heading">Order summary</h2>
+					<dl>
+						<div><dt>Subtotal</dt><dd data-order-field="subtotal"></dd></div>
+						<div><dt>Delivery</dt><dd data-order-field="delivery"></dd></div>
+						<div class="total"><dt>Total <small data-order-field="currency"></small></dt><dd data-order-field="total"></dd></div>
+					</dl>
+				</aside>
+			</div>
+			<a class="button secondary" href={sitePath("/")}>Continue shopping <span aria-hidden="true">↗</span></a>
+			<script id="order-data" type="application/json" is:inline>{}</script>
+		</article>
+		<script src="../../scripts/order-receipt.ts"></script>
 	</section>
 </BaseLayout>
+
+<style>
+	.receipt-page { max-width: 1080px; padding-block: clamp(36px, 7vw, 84px); }
+	.receipt-header { border-top: 4px solid var(--blue); padding-top: 26px; }
+	h1 { margin: 0; font-size: clamp(2rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -.055em; text-wrap: balance; }
+	.receipt-header > p:last-of-type { color: var(--muted); }
+	.order-details { display: grid; grid-template-columns: minmax(0, 1.5fr) .8fr minmax(0, 1fr); gap: 1rem 1.5rem; margin: 24px 0; padding: 20px; background: var(--white); border: 1px solid var(--line); }
+	dt { font-weight: 650; }
+	dd { margin: 0; overflow-wrap: anywhere; }
+	.order-details dt { font-size: .85rem; }
+	.order-details dd { margin-top: .25rem; }
+	.receipt-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 24px; }
+	.receipt-panel { min-width: 0; padding: clamp(16px, 3vw, 26px); background: var(--white); border: 1px solid var(--line); }
+	h2 { margin: 0 0 12px; font-size: 1.25rem; }
+	.receipt-items { list-style: none; margin: 0; padding: 0; }
+	.receipt-item { display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; align-items: center; gap: 14px; padding-block: 16px; border-top: 1px solid var(--line); }
+	.receipt-item:last-child { padding-bottom: 0; }
+	.receipt-item img { object-fit: cover; background: var(--paper); }
+	.receipt-item h3 { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
+	.receipt-item p { margin: 4px 0 0; font-size: .875rem; }
+	.totals dl { margin: 0; }
+	.totals dl div { display: flex; justify-content: space-between; gap: 12px; padding-block: 10px; }
+	.totals .total { border-top: 1px solid var(--line); font-size: 1.15rem; font-weight: 750; padding-bottom: 0; }
+	.total small { font-size: .75rem; }
+	@media (max-width: 700px) {
+		.order-details, .receipt-grid { grid-template-columns: 1fr; }
+		.receipt-item { grid-template-columns: 54px minmax(0, 1fr) auto; gap: 10px; }
+		.receipt-item img { width: 54px; height: 54px; }
+	}
+</style>

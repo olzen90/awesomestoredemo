@@ -4,10 +4,12 @@ function installStoreScripts(storageKey, checkoutPath) {
 	try {
 		settings = JSON.parse(localStorage.getItem(storageKey) || "{}");
 	} catch {
-		return;
+		settings = {};
 	}
 
 	const pendingKey = storageKey + ":pending-order";
+	const receiptKey = storageKey + ":receipt";
+	const cartKey = "awesome-store-cart";
 	const isConfirmation = location.pathname.replace(/\/$/, "") === checkoutPath.replace(/\/$/, "");
 
 	async function insertSnippet(source, target, order) {
@@ -33,6 +35,7 @@ function installStoreScripts(storageKey, checkoutPath) {
 				for (const attribute of node.attributes) {
 					attribute.value = attribute.value
 						.replaceAll("{{order_id}}", order.id)
+						.replaceAll("{{order_email}}", order.email)
 						.replaceAll("{{order_products}}", JSON.stringify(order.products));
 				}
 				if (node.matches('.clerk[data-api="log/sale"]')) {
@@ -48,17 +51,37 @@ function installStoreScripts(storageKey, checkoutPath) {
 	const checkout = typeof settings?.checkout === "string" ? settings.checkout.trim() : "";
 	const headerReady = header ? insertSnippet(header, document.head) : Promise.resolve();
 
-	if (checkout && !isConfirmation) {
+	if (!isConfirmation) {
 		document.addEventListener("click", (event) => {
 			const link = event.target instanceof Element && event.target.closest("[data-checkout-link]");
 			if (!link || link.getAttribute("aria-disabled") === "true" || event.defaultPrevented ||
 				event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 			try {
-				const cart = JSON.parse(localStorage.getItem("awesome-store-cart") || "[]");
-				const products = cart.map(({ id, quantity, price }) => ({ id, quantity, price })).filter((item) =>
+				sessionStorage.removeItem(pendingKey);
+				const cartSource = localStorage.getItem(cartKey);
+				const cart = JSON.parse(cartSource || "[]");
+				const items = cart.filter((item) => item &&
 					Number.isSafeInteger(item.id) && item.id > 0 && Number.isSafeInteger(item.quantity) &&
-					item.quantity > 0 && Number.isFinite(item.price) && item.price >= 0);
-				if (products.length) sessionStorage.setItem(pendingKey, JSON.stringify({ id: "demo-" + crypto.randomUUID(), products }));
+					item.quantity > 0 && Number.isFinite(item.price) && item.price >= 0)
+					.map(({ id, quantity, price, name, image }) => ({ id, quantity, price, name, image }));
+				if (!items.length) {
+					event.preventDefault();
+					return;
+				}
+				const subtotalCents = items.reduce((sum, item) => sum + Math.round(item.price * 100) * item.quantity, 0);
+				const deliveryCents = subtotalCents >= 7500 ? 0 : 495;
+				const order = {
+					id: "AS-" + crypto.randomUUID().toUpperCase(),
+					email: "shopper@awesomestore.example",
+					createdAt: new Date().toISOString(),
+					currency: "EUR",
+					items,
+					products: items.map(({ id, quantity, price }) => ({ id, quantity, price })),
+					subtotal: subtotalCents / 100,
+					delivery: deliveryCents / 100,
+					total: (subtotalCents + deliveryCents) / 100,
+				};
+				sessionStorage.setItem(pendingKey, JSON.stringify({ order, cartSource }));
 			} catch {
 				// Checkout remains usable when storage is unavailable.
 			}
@@ -67,15 +90,23 @@ function installStoreScripts(storageKey, checkoutPath) {
 
 	if (isConfirmation) {
 		let order;
+		let newOrder = false;
 		try {
-			const pending = sessionStorage.getItem(pendingKey);
-			sessionStorage.removeItem(pendingKey);
-			if (pending) order = JSON.parse(pending);
+			const pending = JSON.parse(sessionStorage.getItem(pendingKey) || "null");
+			if (pending?.order?.products?.length) {
+				order = pending.order;
+				sessionStorage.setItem(receiptKey, JSON.stringify(order));
+				sessionStorage.removeItem(pendingKey);
+				newOrder = true;
+				if (localStorage.getItem(cartKey) === pending.cartSource) localStorage.removeItem(cartKey);
+			} else {
+				order = JSON.parse(sessionStorage.getItem(receiptKey) || "null");
+			}
 		} catch {
 			// A direct visit or unavailable storage has no order to track.
 		}
-		if (checkout && order?.products?.length) {
-			window.awesomeStoreOrder = order;
+		if (order?.products?.length) window.awesomeStoreOrder = order;
+		if (checkout && newOrder) {
 			// Initialize sales explicitly because the snippet is mounted dynamically.
 			const mount = document.createElement("div");
 			mount.id = "store-checkout-scripts";
