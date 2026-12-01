@@ -9,7 +9,7 @@ export function productToFeed(product: Product, baseUrl: string) {
 		...product,
 		image: absoluteUrl(baseUrl, product.image),
 		url: absoluteUrl(baseUrl, product.url),
-		color: [product.color.name],
+		color: [product.color.converted_name],
 	};
 }
 

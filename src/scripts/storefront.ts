@@ -200,8 +200,19 @@ document.addEventListener("click", (event) => {
 });
 
 document.addEventListener("DOMContentLoaded", () => {
-	updateCartCount();
-	renderCart();
+	const cart = readCart();
+	const details = document.getElementById("cart-product-details");
+	const products = JSON.parse(details?.textContent || "{}") as Record<number, Pick<CartItem, "name" | "url">>;
+	const currentCart = cart.map((item) => {
+		const product = products[item.id];
+		return product && (product.name !== item.name || product.url !== item.url) ? { ...item, ...product } : item;
+	});
+	if (currentCart.some((item, index) => item !== cart[index])) {
+		saveCart(currentCart);
+	} else {
+		updateCartCount(cart);
+		renderCart(cart);
+	}
 	setupSearchFallback();
 	setupSort();
 });

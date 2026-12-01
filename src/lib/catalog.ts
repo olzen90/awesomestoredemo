@@ -1,3 +1,5 @@
+import { photoColors, photoDepartments, photoKinds, productPhotos } from "./product-photos";
+
 export type ColorAttribute = {
 	name: string;
 	converted_name: string;
@@ -60,20 +62,6 @@ export type BlogPage = {
 	date: string;
 };
 
-type ProductGroup = {
-	department: string;
-	categoryId: number;
-	collection: string;
-	types: string[];
-	descriptors: string[];
-	materials: string[];
-	colors: Array<{ name: string; converted_name: string; color_code: string }>;
-	brands: string[];
-	tags: string[];
-	basePrice: number;
-	sizes: string[];
-};
-
 const BASE_IMAGE = "/images/products";
 const DAY = 86_400;
 const CREATED_AT = 1_744_000_000;
@@ -108,7 +96,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 100,
 		description: "Soft jersey essentials for the everyday rotation.",
-		image: `${BASE_IMAGE}/product-0021.jpg`,
+		image: `${BASE_IMAGE}/product-0014.jpg`,
 	},
 	{
 		id: 103,
@@ -118,7 +106,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 100,
 		description: "Relaxed trousers and refined everyday bottoms.",
-		image: `${BASE_IMAGE}/product-0031.jpg`,
+		image: `${BASE_IMAGE}/product-0027.jpg`,
 	},
 	{
 		id: 200,
@@ -127,7 +115,7 @@ export const categories: Category[] = [
 		url: "/category/footwear",
 		subcategories: [201, 202],
 		description: "Comfort-first footwear made for the long way around.",
-		image: `${BASE_IMAGE}/product-0041.jpg`,
+		image: `${BASE_IMAGE}/product-0036.jpg`,
 	},
 	{
 		id: 201,
@@ -137,7 +125,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 200,
 		description: "Clean silhouettes for commutes, cafés, and city miles.",
-		image: `${BASE_IMAGE}/product-0041.jpg`,
+		image: `${BASE_IMAGE}/product-0036.jpg`,
 	},
 	{
 		id: 202,
@@ -147,7 +135,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 200,
 		description: "Practical traction and breathable comfort for outside.",
-		image: `${BASE_IMAGE}/product-0051.jpg`,
+		image: `${BASE_IMAGE}/product-0047.jpg`,
 	},
 	{
 		id: 300,
@@ -185,7 +173,7 @@ export const categories: Category[] = [
 		url: "/category/home",
 		subcategories: [401, 402, 403],
 		description: "Useful objects with a little more thought in them.",
-		image: `${BASE_IMAGE}/product-0081.jpg`,
+		image: `${BASE_IMAGE}/product-0003.jpg`,
 	},
 	{
 		id: 401,
@@ -195,7 +183,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 400,
 		description: "Ceramics, glassware, and tools for daily rituals.",
-		image: `${BASE_IMAGE}/product-0081.jpg`,
+		image: `${BASE_IMAGE}/product-0214.jpg`,
 	},
 	{
 		id: 402,
@@ -215,7 +203,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 400,
 		description: "Small-scale lighting and sculptural everyday pieces.",
-		image: `${BASE_IMAGE}/product-0101.jpg`,
+		image: `${BASE_IMAGE}/product-0005.jpg`,
 	},
 	{
 		id: 500,
@@ -224,7 +212,7 @@ export const categories: Category[] = [
 		url: "/category/desk-tech",
 		subcategories: [501, 502],
 		description: "A calmer setup for focused work and clear thinking.",
-		image: `${BASE_IMAGE}/product-0121.jpg`,
+		image: `${BASE_IMAGE}/product-0291.jpg`,
 	},
 	{
 		id: 501,
@@ -234,7 +222,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 500,
 		description: "Pens, notebooks, and tools that earn their space.",
-		image: `${BASE_IMAGE}/product-0121.jpg`,
+		image: `${BASE_IMAGE}/product-0307.jpg`,
 	},
 	{
 		id: 502,
@@ -253,7 +241,7 @@ export const categories: Category[] = [
 		url: "/category/wellness",
 		subcategories: [601, 602],
 		description: "Small rituals for slower mornings and better evenings.",
-		image: `${BASE_IMAGE}/product-0141.jpg`,
+		image: `${BASE_IMAGE}/product-0149.jpg`,
 	},
 	{
 		id: 601,
@@ -263,7 +251,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 600,
 		description: "Simple, tactile objects for the daily reset.",
-		image: `${BASE_IMAGE}/product-0141.jpg`,
+		image: `${BASE_IMAGE}/product-0140.jpg`,
 	},
 	{
 		id: 602,
@@ -273,7 +261,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 600,
 		description: "Lightweight essentials for stretching, walking, and going.",
-		image: `${BASE_IMAGE}/product-0151.jpg`,
+		image: `${BASE_IMAGE}/product-0149.jpg`,
 	},
 	{
 		id: 700,
@@ -282,7 +270,7 @@ export const categories: Category[] = [
 		url: "/category/outdoor",
 		subcategories: [701, 702],
 		description: "Reliable pieces for fresh air and open space.",
-		image: `${BASE_IMAGE}/product-0161.jpg`,
+		image: `${BASE_IMAGE}/product-0168.jpg`,
 	},
 	{
 		id: 701,
@@ -292,7 +280,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 700,
 		description: "Practical gear for afternoons outside.",
-		image: `${BASE_IMAGE}/product-0161.jpg`,
+		image: `${BASE_IMAGE}/product-0419.jpg`,
 	},
 	{
 		id: 702,
@@ -302,7 +290,7 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 700,
 		description: "Layers and accessories for shifting skies.",
-		image: `${BASE_IMAGE}/product-0171.jpg`,
+		image: `${BASE_IMAGE}/product-0168.jpg`,
 	},
 	{
 		id: 800,
@@ -311,17 +299,17 @@ export const categories: Category[] = [
 		url: "/category/gifts",
 		subcategories: [801, 802],
 		description: "Good-looking little things for people you like.",
-		image: `${BASE_IMAGE}/product-0181.jpg`,
+		image: `${BASE_IMAGE}/product-0189.jpg`,
 	},
 	{
 		id: 801,
-		name: "Under $50",
+		name: "Under €50",
 		slug: "gifts-under-50",
 		url: "/category/gifts-under-50",
 		subcategories: [],
 		parentId: 800,
 		description: "Small gestures with a strong point of view.",
-		image: `${BASE_IMAGE}/product-0181.jpg`,
+		image: `${BASE_IMAGE}/product-0180.jpg`,
 	},
 	{
 		id: 802,
@@ -331,334 +319,120 @@ export const categories: Category[] = [
 		subcategories: [],
 		parentId: 800,
 		description: "Useful, memorable pieces for open doors and full tables.",
-		image: `${BASE_IMAGE}/product-0191.jpg`,
+		image: `${BASE_IMAGE}/product-0193.jpg`,
 	},
 ];
 
-const groups: ProductGroup[] = [
+// Preserve the original prices and URLs for the 512 SKUs in the order archive.
+// Product metadata comes from the explicit photo catalog below.
+const archivedGroups = [
 	{
-		department: "Apparel",
-		categoryId: 101,
-		collection: "Everyday Uniform",
 		types: ["Overshirt", "Crewneck"],
 		descriptors: ["Studio", "Transit", "Field", "Form", "Daily", "Canvas", "Drift", "Signal", "Soft", "Line"],
-		materials: ["organic cotton", "washed twill", "merino blend", "recycled nylon"],
-		colors: [
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-			{ name: "Oat", converted_name: "Beige", color_code: "#d6c8aa" },
-			{ name: "Charcoal", converted_name: "Gray", color_code: "#383c45" },
-			{ name: "Moss", converted_name: "Green", color_code: "#65745a" },
-		],
-		brands: ["Northline", "Common Field", "Aster Works", "Plain Form"],
-		tags: ["layering", "soft tailoring", "everyday", "transitional"],
 		basePrice: 88,
-		sizes: ["XS", "S", "M", "L", "XL"],
+		colors: ["Cobalt", "Oat", "Charcoal", "Moss"],
 	},
 	{
-		department: "Apparel",
-		categoryId: 102,
-		collection: "Soft Rotation",
 		types: ["T-Shirt", "Long Sleeve"],
 		descriptors: ["Cloud", "Rib", "Studio", "Clean", "Essential", "Air", "Frame", "Easy", "Balance", "Core"],
-		materials: ["supima cotton", "ribbed cotton", "linen jersey", "hemp blend"],
-		colors: [
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-			{ name: "Ink", converted_name: "Black", color_code: "#1f2329" },
-			{ name: "Coral", converted_name: "Red", color_code: "#d87866" },
-			{ name: "Sky", converted_name: "Blue", color_code: "#9ab9cf" },
-		],
-		brands: ["Common Field", "Plain Form", "Lumen", "Aster Works"],
-		tags: ["basics", "layering", "breathable", "soft"],
 		basePrice: 42,
-		sizes: ["XS", "S", "M", "L", "XL"],
+		colors: ["Chalk", "Ink", "Coral", "Sky"],
 	},
 	{
-		department: "Apparel",
-		categoryId: 103,
-		collection: "Long Weekend",
 		types: ["Trouser", "Short"],
 		descriptors: ["Relaxed", "Utility", "Pleat", "Ridge", "Weekend", "Straight", "Harbor", "Studio", "Move", "Easy"],
-		materials: ["cotton canvas", "linen blend", "technical nylon", "corduroy"],
-		colors: [
-			{ name: "Stone", converted_name: "Beige", color_code: "#b9ab91" },
-			{ name: "Olive", converted_name: "Green", color_code: "#59664b" },
-			{ name: "Navy", converted_name: "Blue", color_code: "#293b5b" },
-			{ name: "Clay", converted_name: "Orange", color_code: "#ad654c" },
-		],
-		brands: ["Northline", "Aster Works", "Signal Studio", "Common Field"],
-		tags: ["utility", "relaxed", "weekend", "travel"],
 		basePrice: 96,
-		sizes: ["28", "30", "32", "34", "36"],
+		colors: ["Stone", "Olive", "Navy", "Clay"],
 	},
 	{
-		department: "Footwear",
-		categoryId: 201,
-		collection: "City Miles",
 		types: ["Runner", "Slip-On"],
 		descriptors: ["Metro", "Loop", "Daily", "Lane", "Pace", "Mile", "Transit", "Low", "Round", "Walk"],
-		materials: ["mesh and rubber", "suede and canvas", "full-grain leather", "recycled knit"],
-		colors: [
-			{ name: "Rust", converted_name: "Orange", color_code: "#b8633e" },
-			{ name: "Black", converted_name: "Black", color_code: "#26282c" },
-			{ name: "Fog", converted_name: "Gray", color_code: "#afb3b7" },
-			{ name: "Sage", converted_name: "Green", color_code: "#829783" },
-		],
-		brands: ["Northline", "Groundwork", "Aster Works", "Common Field"],
-		tags: ["comfort", "city", "all day", "low profile"],
 		basePrice: 118,
-		sizes: ["39", "40", "41", "42", "43", "44", "45"],
+		colors: ["Rust", "Black", "Fog", "Sage"],
 	},
 	{
-		department: "Footwear",
-		categoryId: 202,
-		collection: "Outside Practice",
 		types: ["Trail Shoe", "Hiker"],
 		descriptors: ["Summit", "Ridge", "Switchback", "Cairn", "Traverse", "Pine", "Terrain", "Contour", "Track", "Roam"],
-		materials: ["ripstop mesh", "waxed suede", "technical knit", "recycled nylon"],
-		colors: [
-			{ name: "Rust", converted_name: "Orange", color_code: "#b8633e" },
-			{ name: "Forest", converted_name: "Green", color_code: "#3f5947" },
-			{ name: "Slate", converted_name: "Gray", color_code: "#59636f" },
-			{ name: "Sand", converted_name: "Beige", color_code: "#cbb99a" },
-		],
-		brands: ["Groundwork", "Northline", "Field Standard", "Aster Works"],
-		tags: ["trail", "weather ready", "traction", "active"],
 		basePrice: 144,
-		sizes: ["39", "40", "41", "42", "43", "44", "45"],
+		colors: ["Rust", "Forest", "Slate", "Sand"],
 	},
 	{
-		department: "Bags & Travel",
-		categoryId: 301,
-		collection: "Carry Well",
 		types: ["Tote", "Daypack"],
 		descriptors: ["Market", "Transit", "Work", "Open", "Field", "Carry", "Studio", "Weekender", "Utility", "Everyday"],
-		materials: ["heavy canvas", "recycled nylon", "waxed cotton", "vegetable-tanned leather"],
-		colors: [
-			{ name: "Olive", converted_name: "Green", color_code: "#59664b" },
-			{ name: "Ink", converted_name: "Black", color_code: "#1f2329" },
-			{ name: "Natural", converted_name: "Beige", color_code: "#d7c8ae" },
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-		],
-		brands: ["Aster Works", "Northline", "Common Field", "Groundwork"],
-		tags: ["carry", "commute", "travel", "organized"],
 		basePrice: 74,
-		sizes: ["One size"],
+		colors: ["Olive", "Ink", "Natural", "Cobalt"],
 	},
 	{
-		department: "Bags & Travel",
-		categoryId: 302,
-		collection: "Leave Lightly",
 		types: ["Packing Cube", "Travel Case"],
 		descriptors: ["Fold", "Air", "Route", "Transit", "Carry", "Zip", "Cloud", "Map", "Stay", "Ready"],
-		materials: ["ripstop nylon", "recycled polyester", "coated canvas", "soft poly twill"],
-		colors: [
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-			{ name: "Coral", converted_name: "Red", color_code: "#d87866" },
-			{ name: "Stone", converted_name: "Beige", color_code: "#b9ab91" },
-			{ name: "Charcoal", converted_name: "Gray", color_code: "#383c45" },
-		],
-		brands: ["Carrywell", "Common Field", "Aster Works", "Northline"],
-		tags: ["travel", "packable", "organization", "weekend"],
 		basePrice: 28,
-		sizes: ["One size"],
+		colors: ["Cobalt", "Coral", "Stone", "Charcoal"],
 	},
 	{
-		department: "Home",
-		categoryId: 401,
-		collection: "Table Practice",
 		types: ["Carafe", "Serving Bowl"],
 		descriptors: ["Forma", "Dune", "Still", "Arc", "Field", "Ledge", "Morrow", "Stack", "Curve", "Ritual"],
-		materials: ["glazed ceramic", "handblown glass", "stoneware", "brushed steel"],
-		colors: [
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-			{ name: "Smoke", converted_name: "Gray", color_code: "#777b7d" },
-			{ name: "Amber", converted_name: "Orange", color_code: "#b47b3f" },
-			{ name: "Ink", converted_name: "Black", color_code: "#1f2329" },
-		],
-		brands: ["Plain Form", "Stillroom", "Aster Works", "Common Field"],
-		tags: ["table", "hosting", "handmade", "ritual"],
 		basePrice: 38,
-		sizes: ["One size"],
+		colors: ["Chalk", "Smoke", "Amber", "Ink"],
 	},
 	{
-		department: "Home",
-		categoryId: 402,
-		collection: "Soft Landing",
 		types: ["Throw", "Cushion"],
 		descriptors: ["Cloud", "Grid", "Hearth", "Loom", "Quiet", "Fold", "Soft", "Horizon", "Woven", "Rest"],
-		materials: ["washed linen", "organic cotton", "wool blend", "recycled boucle"],
-		colors: [
-			{ name: "Oat", converted_name: "Beige", color_code: "#d6c8aa" },
-			{ name: "Rust", converted_name: "Orange", color_code: "#b8633e" },
-			{ name: "Sage", converted_name: "Green", color_code: "#829783" },
-			{ name: "Ink", converted_name: "Black", color_code: "#1f2329" },
-		],
-		brands: ["Stillroom", "Plain Form", "Common Field", "Morrow House"],
-		tags: ["texture", "comfort", "home", "layering"],
 		basePrice: 54,
-		sizes: ["Small", "Medium", "Large"],
+		colors: ["Oat", "Rust", "Sage", "Ink"],
 	},
 	{
-		department: "Home",
-		categoryId: 403,
-		collection: "Light & Form",
 		types: ["Desk Lamp", "Candle Holder"],
 		descriptors: ["Halo", "Beam", "Orbit", "Dome", "North", "Glow", "Arc", "Signal", "Still", "Focus"],
-		materials: ["brushed aluminum", "powder-coated steel", "opal glass", "solid brass"],
-		colors: [
-			{ name: "Aluminum", converted_name: "Silver", color_code: "#a7aaad" },
-			{ name: "Black", converted_name: "Black", color_code: "#26282c" },
-			{ name: "Warm White", converted_name: "White", color_code: "#f1e6d2" },
-			{ name: "Brass", converted_name: "Gold", color_code: "#b18c54" },
-		],
-		brands: ["Lumen", "Stillroom", "Aster Works", "Plain Form"],
-		tags: ["lighting", "desk", "objects", "warm light"],
 		basePrice: 62,
-		sizes: ["One size"],
+		colors: ["Aluminum", "Black", "Warm White", "Brass"],
 	},
 	{
-		department: "Desk & Tech",
-		categoryId: 501,
-		collection: "Clear Desk",
 		types: ["Notebook", "Desk Tray"],
 		descriptors: ["Index", "Ledger", "Daily", "Grid", "Field", "Focus", "Record", "Open", "Stack", "Mark"],
-		materials: ["recycled paper", "vegetable-tanned leather", "powder-coated steel", "solid walnut"],
-		colors: [
-			{ name: "Navy", converted_name: "Blue", color_code: "#293b5b" },
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-			{ name: "Rust", converted_name: "Orange", color_code: "#b8633e" },
-			{ name: "Moss", converted_name: "Green", color_code: "#65745a" },
-		],
-		brands: ["Plain Form", "Common Field", "Aster Works", "Lumen"],
-		tags: ["desk", "focus", "organization", "giftable"],
 		basePrice: 22,
-		sizes: ["One size"],
+		colors: ["Navy", "Chalk", "Rust", "Moss"],
 	},
 	{
-		department: "Desk & Tech",
-		categoryId: 502,
-		collection: "Quiet Signal",
 		types: ["Desk Speaker", "Charging Dock"],
 		descriptors: ["Mono", "Link", "Pulse", "Dock", "Wave", "Port", "Relay", "Tone", "Charge", "Loop"],
-		materials: ["anodized aluminum", "soft-touch polymer", "recycled ABS", "woven textile"],
-		colors: [
-			{ name: "Charcoal", converted_name: "Gray", color_code: "#383c45" },
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-			{ name: "Coral", converted_name: "Red", color_code: "#d87866" },
-		],
-		brands: ["Lumen", "Aster Works", "Signal Studio", "Plain Form"],
-		tags: ["audio", "power", "desk", "minimal"],
 		basePrice: 46,
-		sizes: ["One size"],
+		colors: ["Charcoal", "Chalk", "Cobalt", "Coral"],
 	},
 	{
-		department: "Wellness",
-		categoryId: 601,
-		collection: "Daily Reset",
 		types: ["Bath Towel", "Body Brush"],
 		descriptors: ["Steam", "Rinse", "Cloud", "Earth", "Soft", "Ritual", "Daily", "Calm", "Warm", "Care"],
-		materials: ["organic cotton", "beechwood", "natural loofah", "linen terry"],
-		colors: [
-			{ name: "Oat", converted_name: "Beige", color_code: "#d6c8aa" },
-			{ name: "Sage", converted_name: "Green", color_code: "#829783" },
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-			{ name: "Clay", converted_name: "Orange", color_code: "#ad654c" },
-		],
-		brands: ["Stillroom", "Morrow House", "Common Field", "Plain Form"],
-		tags: ["bath", "ritual", "self care", "texture"],
 		basePrice: 18,
-		sizes: ["One size"],
+		colors: ["Oat", "Sage", "Chalk", "Clay"],
 	},
 	{
-		department: "Wellness",
-		categoryId: 602,
-		collection: "Move Slowly",
 		types: ["Yoga Mat", "Stretch Strap"],
 		descriptors: ["Ground", "Flow", "Balance", "Open", "Range", "Still", "Pace", "Center", "Ease", "Form"],
-		materials: ["natural rubber", "organic cotton", "recycled foam", "hemp canvas"],
-		colors: [
-			{ name: "Forest", converted_name: "Green", color_code: "#3f5947" },
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-			{ name: "Clay", converted_name: "Orange", color_code: "#ad654c" },
-			{ name: "Charcoal", converted_name: "Gray", color_code: "#383c45" },
-		],
-		brands: ["Groundwork", "Northline", "Stillroom", "Common Field"],
-		tags: ["movement", "studio", "stretch", "active"],
 		basePrice: 34,
-		sizes: ["One size"],
+		colors: ["Forest", "Cobalt", "Clay", "Charcoal"],
 	},
 	{
-		department: "Outdoor",
-		categoryId: 701,
-		collection: "Open Air",
 		types: ["Camp Mug", "Picnic Blanket"],
 		descriptors: ["Ember", "Field", "Camp", "Flint", "Pine", "Open", "Summit", "Trail", "Gather", "Ridge"],
-		materials: ["enamel steel", "recycled wool", "stainless steel", "waxed canvas"],
-		colors: [
-			{ name: "Forest", converted_name: "Green", color_code: "#3f5947" },
-			{ name: "Rust", converted_name: "Orange", color_code: "#b8633e" },
-			{ name: "Navy", converted_name: "Blue", color_code: "#293b5b" },
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-		],
-		brands: ["Groundwork", "Northline", "Field Standard", "Common Field"],
-		tags: ["camp", "picnic", "outside", "weekend"],
 		basePrice: 26,
-		sizes: ["One size"],
+		colors: ["Forest", "Rust", "Navy", "Chalk"],
 	},
 	{
-		department: "Outdoor",
-		categoryId: 702,
-		collection: "Weather Window",
 		types: ["Rain Shell", "Wool Cap"],
 		descriptors: ["Cloudbreak", "North", "Drift", "Storm", "Mist", "Shelter", "Weather", "Coast", "Layer", "Wind"],
-		materials: ["recycled ripstop", "merino wool", "waxed cotton", "technical nylon"],
-		colors: [
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-			{ name: "Olive", converted_name: "Green", color_code: "#59664b" },
-			{ name: "Charcoal", converted_name: "Gray", color_code: "#383c45" },
-			{ name: "Coral", converted_name: "Red", color_code: "#d87866" },
-		],
-		brands: ["Northline", "Groundwork", "Field Standard", "Aster Works"],
-		tags: ["weather", "layering", "wind", "outdoor"],
 		basePrice: 64,
-		sizes: ["S", "M", "L", "XL"],
+		colors: ["Cobalt", "Olive", "Charcoal", "Coral"],
 	},
 	{
-		department: "Gifts",
-		categoryId: 801,
-		collection: "Good Things",
 		types: ["Matchbox", "Small Vase"],
 		descriptors: ["Little", "Bright", "Tiny", "Pocket", "Good", "Kind", "Daily", "Simple", "Lucky", "Small"],
-		materials: ["soy wax", "glazed ceramic", "brass", "recycled glass"],
-		colors: [
-			{ name: "Coral", converted_name: "Red", color_code: "#d87866" },
-			{ name: "Cobalt", converted_name: "Blue", color_code: "#3455b9" },
-			{ name: "Chalk", converted_name: "White", color_code: "#ece9e2" },
-			{ name: "Amber", converted_name: "Orange", color_code: "#b47b3f" },
-		],
-		brands: ["Stillroom", "Plain Form", "Morrow House", "Common Field"],
-		tags: ["giftable", "under 50", "small joy", "host"],
 		basePrice: 14,
-		sizes: ["One size"],
+		colors: ["Coral", "Cobalt", "Chalk", "Amber"],
 	},
 	{
-		department: "Gifts",
-		categoryId: 802,
-		collection: "Open Door",
 		types: ["Serving Board", "Linen Napkin Set"],
 		descriptors: ["Gather", "Host", "Table", "Share", "Open", "Welcome", "Sunday", "Guest", "Common", "Pour"],
-		materials: ["walnut", "linen", "olive wood", "stoneware"],
-		colors: [
-			{ name: "Natural", converted_name: "Brown", color_code: "#a9825a" },
-			{ name: "Oat", converted_name: "Beige", color_code: "#d6c8aa" },
-			{ name: "Forest", converted_name: "Green", color_code: "#3f5947" },
-			{ name: "Ink", converted_name: "Black", color_code: "#1f2329" },
-		],
-		brands: ["Morrow House", "Stillroom", "Common Field", "Plain Form"],
-		tags: ["hosting", "giftable", "table", "under 100"],
 		basePrice: 48,
-		sizes: ["One size"],
+		colors: ["Natural", "Oat", "Forest", "Ink"],
 	},
 ];
 
@@ -670,64 +444,80 @@ function money(value: number) {
 	return Math.round(value * 100) / 100;
 }
 
-// The first 512 products are the catalog represented by the frozen order
-// archive. New products are appended after that watermark so existing product
-// IDs, URLs, images, and order references remain stable as the catalog grows.
 const ARCHIVED_PRODUCT_COUNT = 512;
-const TOTAL_PRODUCT_COUNT = 512;
-const INITIAL_GROUP_PRODUCT_COUNTS = groups.map((_group, groupIndex) => (groupIndex < 8 ? 29 : 28));
+const archivedProductSeeds = archivedGroups.flatMap((group, groupIndex) =>
+	Array.from({ length: groupIndex < 8 ? 29 : 28 }, (_, localIndex) => {
+		const edition = Math.floor(localIndex / (group.descriptors.length * group.types.length));
+		const type = group.types[Math.floor(localIndex / group.descriptors.length) % group.types.length];
+		const descriptor = group.descriptors[localIndex % group.descriptors.length];
+		const color = group.colors[(localIndex + groupIndex) % group.colors.length];
+		const legacyName = `${descriptor} ${color} ${type}${edition ? ` Edition ${edition + 1}` : ""}`;
+		return { groupIndex, localIndex, basePrice: group.basePrice, legacyName };
+	}),
+);
 
-function createProduct(group: ProductGroup, groupIndex: number, localIndex: number, productIndex: number): Product {
-	const edition = Math.floor(localIndex / (group.descriptors.length * group.types.length));
-	const type = group.types[Math.floor(localIndex / group.descriptors.length) % group.types.length] ?? group.types[0];
-	const descriptor = group.descriptors[localIndex % group.descriptors.length];
-	const color = group.colors[(localIndex + groupIndex) % group.colors.length];
-	const brand = group.brands[(localIndex + groupIndex) % group.brands.length];
-	const material = group.materials[(localIndex + groupIndex) % group.materials.length];
-	const id = 10_001 + productIndex;
-	const productNumber = String(productIndex + 1).padStart(4, "0");
-	const name = `${descriptor} ${color.name} ${type}${edition ? ` Edition ${edition + 1}` : ""}`;
-	const listPrice = money(group.basePrice + (localIndex % 5) * 9 + groupIndex * 3);
+const categoryById = new Map(categories.map((category) => [category.id, category]));
+
+function createProduct(photoNumber: number, [kind, shade, model]: (typeof productPhotos)[number]): Product {
+	const [label, profile, material, sizes] = photoKinds[kind];
+	const details = photoDepartments[profile];
+	const color = photoColors[shade];
+	const productIndex = photoNumber - 1;
+	const id = 10_000 + photoNumber;
+	const image = `${BASE_IMAGE}/product-${String(photoNumber).padStart(4, "0")}.jpg`;
+	const name = `${model} ${color.name} ${label}`;
+	const slug = `${slugify(name)}-${id}`;
+
+	const seed = archivedProductSeeds[productIndex];
+	const { groupIndex, localIndex, basePrice } = seed ?? { groupIndex: 0, localIndex: productIndex, basePrice: 40 };
+	const listPrice = money(basePrice + (localIndex % 5) * 9 + groupIndex * 3);
 	const onSale = (localIndex + groupIndex) % 7 === 0;
 	const price = onSale ? money(listPrice * 0.8) : listPrice;
 	const marginGroup = ((productIndex * 3 + groupIndex) % 5) + 1;
-	// Deterministic demo estimates: higher groups have higher regular-price
-	// margins (roughly 28–60%). Costs stay fixed when a product is discounted.
+	// Keep the cost basis fixed between list and selling price when discounted.
 	const regularMargin = (28 + (marginGroup - 1) * 8 + ((id + groupIndex) % 5) - 2) / 100;
 	const estimatedUnitCost = money(listPrice * (1 - regularMargin));
 	const profit = money(price - estimatedUnitCost);
 	const marginPercent = money(profit / price * 100);
-	const image = `${BASE_IMAGE}/product-${productNumber}.jpg`;
 	const createdAt = productIndex < ARCHIVED_PRODUCT_COUNT
 		? CREATED_AT - (ARCHIVED_PRODUCT_COUNT - productIndex) * DAY
 		: CREATED_AT + (productIndex - ARCHIVED_PRODUCT_COUNT + 1) * DAY;
 
+	const categoryIds: number[] = [];
+	const primaryCategoryId = profile === "host" ? 401 : details.categoryId;
+	categoryIds.push(profile === "gifts" && price < 50 ? 801 : primaryCategoryId);
+	if (profile === "host" || ["ceramicVase", "metalVase", "glassVase", "candleHolder", "candleSet"].includes(kind)) {
+		categoryIds.push(802);
+	}
+	const primaryCategory = categoryById.get(categoryIds[0])!;
+	const department = primaryCategory.parentId ? categoryById.get(primaryCategory.parentId)!.name : primaryCategory.name;
+
 	return {
 		id,
 		name,
-		slug: `${slugify(name)}-${id}`,
-		description: `${name} by ${brand}, made from ${material} for the ${group.collection.toLowerCase()} collection. Designed to be used often, kept for a long time, and styled without much effort.`,
+		slug,
+		description: `${name} by ${details.brand}, in ${material}. ${details.usage}`,
 		price,
 		list_price: listPrice,
 		on_sale: onSale,
 		image,
-		url: `/product/${slugify(name)}-${id}`,
-		categories: [group.categoryId],
+		url: `/product/${slug}`,
+		categories: categoryIds,
 		created_at: createdAt,
-		brand,
+		brand: details.brand,
 		color: { ...color, image },
 		reviews_amount: 18 + ((localIndex * 17 + groupIndex * 13) % 183),
 		reviews_avg: money(4 + ((localIndex + groupIndex) % 10) / 10),
 		material,
-		size_options: group.sizes,
-		collection: group.collection,
+		size_options: sizes ?? ("sizes" in details ? details.sizes : ["One size"]),
+		collection: details.collection,
 		season: ["Spring", "Summer", "Autumn", "Winter"][(localIndex + groupIndex) % 4],
-		tags: [...group.tags.slice(0, 3), color.converted_name.toLowerCase()],
+		tags: [...details.tags, slugify(label).replaceAll("-", " "), color.converted_name.toLowerCase()],
 		stock_status: localIndex % 11 === 0 ? "low_stock" : "in_stock",
 		inventory: 4 + ((localIndex * 29 + groupIndex * 11) % 96),
 		is_featured: (localIndex + groupIndex) % 4 === 0,
 		is_new: localIndex < 3,
-		department: group.department,
+		department,
 		sku: `AWS-${String(id).padStart(5, "0")}`,
 		margin_group: marginGroup,
 		profit,
@@ -735,21 +525,11 @@ function createProduct(group: ProductGroup, groupIndex: number, localIndex: numb
 	};
 }
 
-const archivedProducts = groups.flatMap((group, groupIndex) => {
-	const groupProductCount = INITIAL_GROUP_PRODUCT_COUNTS[groupIndex] ?? 0;
-	const groupOffset = INITIAL_GROUP_PRODUCT_COUNTS.slice(0, groupIndex).reduce((total, count) => total + count, 0);
-	return Array.from({ length: groupProductCount }, (_, localIndex) => createProduct(group, groupIndex, localIndex, groupOffset + localIndex));
-});
-
-const additionalProductCount = Math.max(0, TOTAL_PRODUCT_COUNT - ARCHIVED_PRODUCT_COUNT);
-const additionalProducts = Array.from({ length: additionalProductCount }, (_, extraIndex) => {
-	const groupIndex = extraIndex % groups.length;
-	const group = groups[groupIndex] ?? groups[0];
-	const localIndex = (INITIAL_GROUP_PRODUCT_COUNTS[groupIndex] ?? 0) + Math.floor(extraIndex / groups.length);
-	return createProduct(group, groupIndex, localIndex, ARCHIVED_PRODUCT_COUNT + extraIndex);
-});
-
-export const products: Product[] = [...archivedProducts, ...additionalProducts];
+export const products: Product[] = Object.entries(productPhotos).map(([number, photo]) => createProduct(Number(number), photo));
+export const legacyProductSlugs = new Map(archivedProductSeeds.map(({ legacyName }, index) => {
+	const id = 10_001 + index;
+	return [id, `${slugify(legacyName)}-${id}`] as const;
+}));
 
 export const blogPages: BlogPage[] = [
 	{

@@ -1,13 +1,21 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { products, categories } from "../../lib/catalog";
+import { products, categories, legacyProductSlugs } from "../../lib/catalog";
 import { sitePath } from "../../lib/site";
 
 export function getStaticPaths() {
-	return products.map((product) => ({ params: { slug: product.slug }, props: { product } }));
+	return products.flatMap((product) => {
+		const canonical = { params: { slug: product.slug }, props: { product } };
+		const legacySlug = legacyProductSlugs.get(product.id);
+		return legacySlug && legacySlug !== product.slug
+			? [canonical, { params: { slug: legacySlug }, props: { product } }]
+			: [canonical];
+	});
 }
 
 const { product } = Astro.props;
+if (Astro.params.slug !== product.slug) return Astro.redirect(sitePath(`${product.url}/`), 301);
+
 const productCategory = categories.find((category) => category.id === product.categories[0]);
 const price = new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR" }).format(product.price);
 const listPrice = new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR" }).format(product.list_price);

@@ -54,13 +54,20 @@ const productIds = new Set((products || []).map((product) => product.id));
 if (products && products.length < 512) errors.push(`Expected at least 512 products, found ${products.length}`);
 if (products) {
 	const ids = new Set();
+	const names = new Set();
+	const images = new Set();
 	const urls = new Set();
 	for (const product of products) {
 		for (const field of requiredProductFields) if (!(field in product)) errors.push(`Product ${product.id ?? "unknown"} is missing ${field}`);
 		if (ids.has(product.id)) errors.push(`Duplicate product ID: ${product.id}`);
 		ids.add(product.id);
+		if (names.has(product.name)) errors.push(`Duplicate product name: ${product.name}`);
+		names.add(product.name);
+		if (images.has(product.image)) errors.push(`Duplicate product image: ${product.image}`);
+		images.add(product.image);
 		if (urls.has(product.url)) errors.push(`Duplicate product URL: ${product.url}`);
 		urls.add(product.url);
+		if (!fs.existsSync(path.join(dist, "product", product.slug, "index.html"))) errors.push(`Missing product detail page for ${product.id}`);
 		if (typeof product.id !== "number") errors.push(`Product ${product.id} does not use an integer ID`);
 		if (!Array.isArray(product.categories) || product.categories.length === 0) errors.push(`Product ${product.id} has no categories`);
 		if (!Array.isArray(product.color) || product.color.length === 0 || product.color.some((color) => typeof color !== "string" || !color.trim())) errors.push(`Product ${product.id} has an invalid color attribute; expected a non-empty list of simple color names`);
@@ -84,7 +91,12 @@ if (products) {
 if (categories && categories.length !== 26) errors.push(`Expected 26 categories, found ${categories.length}`);
 if (categories) {
 	const categoryIds = new Set(categories.map((category) => category.id));
-	for (const category of categories) for (const childId of category.subcategories || []) if (!categoryIds.has(childId)) errors.push(`Category ${category.id} references missing child ${childId}`);
+	for (const category of categories) {
+		const memberCategoryIds = new Set([category.id, ...category.subcategories]);
+		for (const childId of category.subcategories) if (!categoryIds.has(childId)) errors.push(`Category ${category.id} references missing child ${childId}`);
+		const cover = products?.find((product) => product.image === category.image);
+		if (!cover?.categories.some((id) => memberCategoryIds.has(id))) errors.push(`Category ${category.id} has a cover outside its catalog`);
+	}
 	for (const product of products || []) for (const categoryId of product.categories || []) if (!categoryIds.has(categoryId)) errors.push(`Product ${product.id} references missing category ${categoryId}`);
 }
 
@@ -150,6 +162,7 @@ if (orders) {
 }
 if (combined) {
 	if (combined.products?.length < 512) errors.push("Combined feed does not contain at least 512 products");
+	if (products && JSON.stringify(combined.products) !== JSON.stringify(products)) errors.push("Combined and standalone product feeds differ");
 	if (combined.orders?.length < 10_000) errors.push("Combined feed does not contain at least 10000 orders");
 	if (orders && JSON.stringify(combined.orders) !== JSON.stringify(orders)) errors.push("Combined and standalone order feeds differ, including delivery_estimate");
 	if (combined.config?.strict !== false) errors.push("Combined feed config.strict must be false");
@@ -161,6 +174,21 @@ const routeCounts = {
 	category: collectHtmlFiles(path.join(dist, "category")).length,
 	blog: collectHtmlFiles(path.join(dist, "blog")).length,
 };
+
+const builtHtmlFiles = collectHtmlFiles(path.join(dist, "product"));
+for (const filePath of builtHtmlFiles) {
+	const html = fs.readFileSync(filePath, "utf8");
+	const relativePath = path.relative(dist, filePath);
+	const redirect = html.match(/<meta http-equiv="refresh" content="0;url=([^"]+)">/);
+	if (redirect) {
+		const slug = redirect[1].match(/\/product\/([^/]+)\/$/)?.[1];
+		const originalId = path.basename(path.dirname(filePath)).match(/-(\d+)$/)?.[1];
+		if (!products?.some((product) => product.slug === slug && String(product.id) === originalId)) {
+			errors.push(`Invalid legacy product redirect in ${relativePath}`);
+		}
+	}
+}
+
 if (!fs.existsSync(path.join(dist, "cart", "index.html"))) errors.push("Missing /cart route");
 if (fs.existsSync(path.join(dist, "basket", "index.html"))) errors.push("Legacy /basket route should not be generated");
 if (routeCounts.product < 512) errors.push(`Expected at least 512 product routes, found ${routeCounts.product}`);

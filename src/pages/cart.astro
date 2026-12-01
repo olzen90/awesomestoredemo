@@ -1,9 +1,15 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { products } from "../lib/catalog";
 import { sitePath } from "../lib/site";
+
+const productDetails = JSON.stringify(Object.fromEntries(
+	products.map(({ id, name, url }) => [id, { name, url: sitePath(url) }]),
+)).replace(/</g, "\\u003c");
 ---
 
 <BaseLayout title="Your cart — Awesome Store" description="Review the products in your Awesome Store cart.">
+	<script id="cart-product-details" type="application/json" is:inline set:html={productDetails}></script>
 	<section class="shell cart-page">
 		<!-- Existing webshop context: the cart product IDs are updated from the local cart. -->
 		<div id="cart-context" class="sr-only" data-context="cart" data-cart-ids="" data-cart-product-ids="" data-cart-items="[]"></div>
