@@ -7550,7 +7550,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T10:00:43+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0031",
@@ -7561,7 +7561,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T10:01:22+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0143",
@@ -7572,7 +7572,7 @@
       "mode": "clerk",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T10:01:37+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0041",
@@ -7583,7 +7583,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:03:02+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -7595,7 +7595,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:04:16+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -7607,7 +7607,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:04:20+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0035",
@@ -7618,7 +7618,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T10:04:30+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0026",
@@ -7629,7 +7629,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T10:04:38+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0314",
@@ -7640,7 +7640,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T10:04:47+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0030",
@@ -7651,7 +7651,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:05:08+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -7663,7 +7663,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T10:05:10+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0386",
@@ -7674,7 +7674,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T10:05:51+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0265",
@@ -7685,7 +7685,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:06:16+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0007",
@@ -7696,7 +7696,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:06:22+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0106",
@@ -7707,7 +7707,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T10:06:25+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0009",
@@ -7718,7 +7718,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:06:56+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -7730,7 +7730,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T10:07:44+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0117",
@@ -7741,7 +7741,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:10:43+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0045",
@@ -7752,7 +7752,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:10:51+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -7764,7 +7764,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T10:10:59+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0375",
@@ -7775,7 +7775,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T10:11:28+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0152",
@@ -7786,7 +7786,7 @@
       "mode": "clerk",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:11:30+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0049",
@@ -7797,7 +7797,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T10:11:31+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0061",
@@ -7808,7 +7808,7 @@
       "mode": "mixed",
       "channel": "chat",
       "scheduled_at": "2026-12-04T10:11:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0160",
@@ -7819,7 +7819,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T10:12:40+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0276",
@@ -7830,7 +7830,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T10:12:43+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0262",
@@ -7841,7 +7841,7 @@
       "mode": "clerk",
       "channel": "email",
       "scheduled_at": "2026-12-04T10:14:19+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0021",
@@ -7852,7 +7852,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:14:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0011",
@@ -7863,7 +7863,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T10:16:49+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -7875,7 +7875,7 @@
       "mode": "mixed",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T10:16:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0253",
@@ -7886,7 +7886,7 @@
       "mode": "mixed",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:00:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0153",
@@ -7897,7 +7897,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:01:19+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0014",
@@ -7908,7 +7908,7 @@
       "mode": "mixed",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:01:51+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0292",
@@ -7919,7 +7919,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:02:22+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0139",
@@ -7930,7 +7930,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:02:56+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0122",
@@ -7941,7 +7941,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:03:58+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0027",
@@ -7952,7 +7952,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:03:59+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0439",
@@ -7963,7 +7963,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:04:40+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0060",
@@ -7974,7 +7974,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T11:05:04+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0019",
@@ -7985,7 +7985,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:05:22+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0141",
@@ -7996,7 +7996,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:06:05+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0256",
@@ -8007,7 +8007,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:06:29+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0226",
@@ -8018,7 +8018,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:07:12+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0381",
@@ -8029,7 +8029,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T11:07:58+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0216",
@@ -8040,7 +8040,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:07:59+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0422",
@@ -8051,7 +8051,7 @@
       "mode": "mixed",
       "channel": "email",
       "scheduled_at": "2026-12-04T11:08:00+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0105",
@@ -8062,7 +8062,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:08:53+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0359",
@@ -8073,7 +8073,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T11:09:10+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0129",
@@ -8084,7 +8084,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:09:42+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0148",
@@ -8095,7 +8095,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:09:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0305",
@@ -8106,7 +8106,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T11:10:26+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0014",
@@ -8117,7 +8117,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T11:11:01+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8129,7 +8129,7 @@
       "mode": "mixed",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:11:18+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0421",
@@ -8140,7 +8140,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:11:18+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0432",
@@ -8151,7 +8151,7 @@
       "mode": "mixed",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:12:53+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0207",
@@ -8162,7 +8162,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T11:14:30+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0150",
@@ -8173,7 +8173,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T11:14:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0111",
@@ -8184,7 +8184,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T11:15:24+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0149",
@@ -8195,7 +8195,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T11:16:13+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0140",
@@ -8206,7 +8206,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T12:00:50+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0083",
@@ -8217,7 +8217,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T12:00:59+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0167",
@@ -8228,7 +8228,7 @@
       "mode": "mixed",
       "channel": "email",
       "scheduled_at": "2026-12-04T12:01:31+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0051",
@@ -8239,7 +8239,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T12:03:03+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0323",
@@ -8250,7 +8250,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:03:48+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0086",
@@ -8261,7 +8261,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T12:04:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0184",
@@ -8272,7 +8272,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T12:05:12+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0049",
@@ -8283,7 +8283,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:05:57+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8295,7 +8295,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:06:01+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0166",
@@ -8306,7 +8306,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T12:06:06+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0419",
@@ -8317,7 +8317,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T12:07:54+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0043",
@@ -8328,7 +8328,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:08:27+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8340,7 +8340,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T12:08:48+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0428",
@@ -8351,7 +8351,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T12:10:42+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0033",
@@ -8362,7 +8362,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T12:11:44+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0180",
@@ -8373,7 +8373,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:12:34+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0364",
@@ -8384,7 +8384,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T12:12:34+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0183",
@@ -8395,7 +8395,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:13:01+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0431",
@@ -8406,7 +8406,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T12:13:40+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0345",
@@ -8417,7 +8417,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T12:14:43+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0382",
@@ -8428,7 +8428,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:14:57+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0029",
@@ -8439,7 +8439,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:15:04+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8451,7 +8451,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T12:15:05+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0331",
@@ -8462,7 +8462,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:15:16+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0417",
@@ -8473,7 +8473,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T12:15:34+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0128",
@@ -8484,7 +8484,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T12:15:43+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-search-0031",
@@ -8495,7 +8495,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T12:16:15+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8507,7 +8507,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T13:00:39+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8519,7 +8519,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T13:01:34+01:00",
-      "status": "pending",
+      "status": "in_progress",
       "search_volume": true
     },
     {
@@ -8531,7 +8531,7 @@
       "mode": "mixed",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T13:04:23+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0131",
@@ -8542,7 +8542,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T13:06:40+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0200",
@@ -8553,7 +8553,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T13:08:42+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0324",
@@ -8564,7 +8564,7 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-04T13:08:56+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0126",
@@ -8575,7 +8575,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T13:09:06+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0223",
@@ -8586,7 +8586,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T13:12:47+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0098",
@@ -8597,7 +8597,7 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-04T13:13:46+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0062",
@@ -8608,7 +8608,7 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-04T13:13:55+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0087",
@@ -8619,7 +8619,7 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-04T13:14:07+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0344",
@@ -8630,7 +8630,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T13:14:13+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0342",
@@ -8641,7 +8641,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T13:14:18+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0317",
@@ -8652,7 +8652,7 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-04T13:14:39+01:00",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "demo-2026-12-04-0213",
