@@ -19,7 +19,155 @@
       "mode": "mixed",
       "channel": "recommendations",
       "scheduled_at": "2026-12-05T00:06:11+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10034
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "42387e3cdcc9",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "42387e3cdcc9",
+            "email": "tony.stark.recommendations-2026-12-05-31@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "42387e3cdcc9",
+            "url": "https://awesome-store-demo.com/category/bottoms",
+            "category": "103"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 103,
+            "visitor": "42387e3cdcc9",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "42387e3cdcc9",
+            "product": 10034,
+            "n": 5,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "42387e3cdcc9",
+            "url": "https://awesome-store-demo.com/product/relaxed-brown-trousers-10034",
+            "product": "10034"
+          },
+          {
+            "api": "log/product",
+            "visitor": "42387e3cdcc9",
+            "product": "10034"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "42387e3cdcc9",
+            "email": "tony.stark.recommendations-2026-12-05-31@example.com",
+            "products": [
+              {
+                "id": 10034,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "42387e3cdcc9",
+            "url": "https://awesome-store-demo.com/product/field-navy-t-shirt-10017",
+            "product": "10017"
+          },
+          {
+            "api": "log/product",
+            "visitor": "42387e3cdcc9",
+            "product": "10017"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "42387e3cdcc9",
+            "email": "tony.stark.recommendations-2026-12-05-31@example.com",
+            "products": [
+              {
+                "id": 10034,
+                "quantity": 1
+              },
+              {
+                "id": 10017,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "42387e3cdcc9",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          },
+          {
+            "api": "log/sale",
+            "sale": "demo-2026-12-05-0031",
+            "visitor": "42387e3cdcc9",
+            "customer": "demo-recommendations-2026-12-05-31",
+            "email": "tony.stark.recommendations-2026-12-05-31@example.com",
+            "products": [
+              {
+                "id": 10034,
+                "price": 81,
+                "quantity": 1
+              },
+              {
+                "id": 10017,
+                "price": 97,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "42387e3cdcc9",
+            "email": "tony.stark.recommendations-2026-12-05-31@example.com",
+            "products": []
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "42387e3cdcc9",
+            "url": "https://olzen90.github.io/awesomestoredemo/checkout/success/"
+          }
+        ],
+        "sale": {
+          "sale": "demo-2026-12-05-0031",
+          "visitor": "42387e3cdcc9",
+          "customer": "demo-recommendations-2026-12-05-31",
+          "email": "tony.stark.recommendations-2026-12-05-31@example.com",
+          "products": [
+            {
+              "id": 10034,
+              "price": 81,
+              "quantity": 1
+            },
+            {
+              "id": 10017,
+              "price": 97,
+              "quantity": 1
+            }
+          ]
+        },
+        "revenue": 178.0,
+        "estimated_profit": 71.5
+      },
+      "processed_at": "2026-12-05T01:57:38.382546+01:00"
     },
     {
       "id": "demo-2026-12-05-0017",
@@ -30,7 +178,64 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-05T00:15:12+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "slow-morning",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10354
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "ceafde898d15",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "ceafde898d15",
+            "email": "leia.organa.recommendations-2026-12-05-17@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "ceafde898d15",
+            "url": "https://awesome-store-demo.com/category/bath-body",
+            "category": "601"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 601,
+            "visitor": "ceafde898d15",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "ceafde898d15",
+            "product": 10354,
+            "n": 8,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "ceafde898d15",
+            "url": "https://awesome-store-demo.com/product/folded-band-sage-bath-towel-10354",
+            "product": "10354"
+          },
+          {
+            "api": "log/product",
+            "visitor": "ceafde898d15",
+            "product": "10354"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-05T01:57:38.382546+01:00"
     },
     {
       "id": "demo-2026-12-05-0011",
@@ -41,7 +246,27 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-05T01:00:23+01:00",
-      "status": "in_progress"
+      "status": "needs_review",
+      "attempt_events": [
+        {
+          "api": "log/pageview",
+          "visitor": "483433282335",
+          "url": "https://olzen90.github.io/awesomestoredemo/"
+        },
+        {
+          "api": "log/email",
+          "visitor": "483433282335",
+          "email": "jeanluc.picard.email-2026-12-05-11@example.com"
+        },
+        {
+          "api": "log/pageview",
+          "visitor": "483433282335",
+          "url": "https://awesome-store-demo.com/category/desk-essentials",
+          "category": "501"
+        }
+      ],
+      "error": "Email click did not return a tracking redirect",
+      "processed_at": "2026-12-05T01:57:38.382546+01:00"
     },
     {
       "id": "demo-2026-12-05-search-0037",
@@ -52,8 +277,136 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-05T01:13:52+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "focused-workday",
+        "channel": "search",
+        "clicked_ids": [
+          10331
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "6b54accb4d07",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "6b54accb4d07",
+            "email": "jeanluc.picard.search-2026-12-05-37@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6b54accb4d07",
+            "url": "https://awesome-store-demo.com/category/power-audio",
+            "category": "502"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6b54accb4d07",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=white+curved+cradle+cream+charging+stand"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "6b54accb4d07",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "white curved cradle cream charging stand"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6b54accb4d07",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=curved+cradle+cream+charging+stand"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "6b54accb4d07",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "curved cradle cream charging stand"
+          },
+          {
+            "api": "log/click",
+            "visitor": "6b54accb4d07",
+            "product": 10331,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6b54accb4d07",
+            "url": "https://awesome-store-demo.com/product/curved-cradle-cream-charging-stand-10331",
+            "product": "10331"
+          },
+          {
+            "api": "log/product",
+            "visitor": "6b54accb4d07",
+            "product": "10331"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "6b54accb4d07",
+            "email": "jeanluc.picard.search-2026-12-05-37@example.com",
+            "products": [
+              {
+                "id": 10331,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6b54accb4d07",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-05T01:57:38.382546+01:00"
     },
     {
       "id": "demo-2026-12-05-0165",
@@ -64,7 +417,65 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-05T01:14:20+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "weekend-traveller",
+        "channel": "chat",
+        "clicked_ids": [
+          10069
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "16b3605640fe",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "16b3605640fe",
+            "email": "hermione.granger.chat-2026-12-05-165@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "16b3605640fe",
+            "url": "https://awesome-store-demo.com/category/travel-accessories",
+            "category": "302"
+          },
+          {
+            "api": "chat/message",
+            "visitor": "16b3605640fe",
+            "chat_uid": "7500e7d1-677a-43c1-b2b0-0ef6c63aff47",
+            "prompt": "I'm shopping for flat front oat travel case for my weekend traveller. My budget is 250 euros. Can you show me suitable products?",
+            "message_types": [
+              "single_product",
+              "text"
+            ],
+            "returned_ids": [
+              10069
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "16b3605640fe",
+            "product": 10069,
+            "n": 0,
+            "source_api": "assistant/search/products"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "16b3605640fe",
+            "url": "https://awesome-store-demo.com/product/flat-front-oat-travel-case-10069",
+            "product": "10069"
+          },
+          {
+            "api": "log/product",
+            "visitor": "16b3605640fe",
+            "product": "10069"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-05T01:57:38.382546+01:00"
     },
     {
       "id": "demo-2026-12-05-search-0049",
