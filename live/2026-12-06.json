@@ -19,7 +19,64 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-06T00:01:50+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "focused-workday",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10325
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "f4e3be3d8754",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "f4e3be3d8754",
+            "email": "tony.stark.recommendations-2026-12-06-55@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "f4e3be3d8754",
+            "url": "https://awesome-store-demo.com/category/power-audio",
+            "category": "502"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 502,
+            "visitor": "f4e3be3d8754",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "f4e3be3d8754",
+            "product": 10325,
+            "n": 0,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "f4e3be3d8754",
+            "url": "https://awesome-store-demo.com/product/round-coral-speaker-10325",
+            "product": "10325"
+          },
+          {
+            "api": "log/product",
+            "visitor": "f4e3be3d8754",
+            "product": "10325"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-06T01:03:52.732566+01:00"
     },
     {
       "id": "demo-2026-12-06-0166",
@@ -30,7 +87,64 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-06T00:06:04+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "focused-workday",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10316
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "015a06b5dc53",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "015a06b5dc53",
+            "email": "neo.recommendations-8@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "015a06b5dc53",
+            "url": "https://awesome-store-demo.com/category/desk-essentials",
+            "category": "501"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 501,
+            "visitor": "015a06b5dc53",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "015a06b5dc53",
+            "product": 10316,
+            "n": 2,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "015a06b5dc53",
+            "url": "https://awesome-store-demo.com/product/folio-charcoal-notebook-10316",
+            "product": "10316"
+          },
+          {
+            "api": "log/product",
+            "visitor": "015a06b5dc53",
+            "product": "10316"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-06T01:03:52.732566+01:00"
     },
     {
       "id": "demo-2026-12-06-0386",
@@ -41,7 +155,96 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-06T00:09:16+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "slow-morning",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "44ad341b0979",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "44ad341b0979",
+            "email": "hermione.granger.search-2026-12-06-386@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "44ad341b0979",
+            "url": "https://awesome-store-demo.com/category/bath-body",
+            "category": "601"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "44ad341b0979",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=white+padded+strap+cream+body+brush"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "44ad341b0979",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "white padded strap cream body brush"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "44ad341b0979",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=padded+strap+cream+body+brush"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "44ad341b0979",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "padded strap cream body brush"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-06T01:03:52.732566+01:00"
     },
     {
       "id": "demo-2026-12-06-0213",
@@ -52,7 +255,65 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-06T00:15:51+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "chat",
+        "clicked_ids": [
+          10007
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "d53a5e6327a4",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "d53a5e6327a4",
+            "email": "luke.skywalker.chat-31@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "d53a5e6327a4",
+            "url": "https://awesome-store-demo.com/category/shirts-layers",
+            "category": "101"
+          },
+          {
+            "api": "chat/message",
+            "visitor": "d53a5e6327a4",
+            "chat_uid": "fdd4b8cb-13c5-4e29-99ba-1000e2b76924",
+            "prompt": "I'm shopping for field charcoal overshirt for my wardrobe refresh. My budget is 220 euros. Can you show me suitable products?",
+            "message_types": [
+              "single_product",
+              "text"
+            ],
+            "returned_ids": [
+              10007
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "d53a5e6327a4",
+            "product": 10007,
+            "n": 0,
+            "source_api": "assistant/search/products"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "d53a5e6327a4",
+            "url": "https://awesome-store-demo.com/product/field-charcoal-overshirt-10007",
+            "product": "10007"
+          },
+          {
+            "api": "log/product",
+            "visitor": "d53a5e6327a4",
+            "product": "10007"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-06T01:03:52.732566+01:00"
     },
     {
       "id": "demo-2026-12-06-search-0007",
@@ -63,8 +324,65 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-06T00:16:43+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "c60a1477a896",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "c60a1477a896",
+            "email": "neo.search-2026-12-06-7@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "c60a1477a896",
+            "url": "https://awesome-store-demo.com/category/bottoms",
+            "category": "103"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "c60a1477a896",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=brown+trousers"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "c60a1477a896",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "brown trousers"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-06T01:03:52.732566+01:00"
     },
     {
       "id": "demo-2026-12-06-0253",
@@ -75,7 +393,78 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-06T01:03:52+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "home-host",
+        "channel": "chat",
+        "clicked_ids": [
+          10492
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "b5d8af59a50f",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "b5d8af59a50f",
+            "email": "ellen.ripley.chat-2026-12-06-253@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "b5d8af59a50f",
+            "url": "https://awesome-store-demo.com/category/kitchen-table",
+            "category": "401"
+          },
+          {
+            "api": "chat/message",
+            "visitor": "b5d8af59a50f",
+            "chat_uid": "c8f31cc4-cda3-43fd-894f-ef158c32d4c7",
+            "prompt": "I'm shopping for wood serving board for my home host. My budget is 200 euros. Can you show me suitable products?",
+            "message_types": [
+              "slider",
+              "text"
+            ],
+            "returned_ids": [
+              10195,
+              10197,
+              10191,
+              10193,
+              10510,
+              10199,
+              10490,
+              10486,
+              10506,
+              10492,
+              10512,
+              10488,
+              10508,
+              10494
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "b5d8af59a50f",
+            "product": 10492,
+            "n": 9,
+            "source_api": "assistant/search/products"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "b5d8af59a50f",
+            "url": "https://awesome-store-demo.com/product/soft-rectangle-brown-wood-serving-board-10492",
+            "product": "10492"
+          },
+          {
+            "api": "log/product",
+            "visitor": "b5d8af59a50f",
+            "product": "10492"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-06T01:03:52.732566+01:00"
     },
     {
       "id": "demo-2026-12-06-0355",
