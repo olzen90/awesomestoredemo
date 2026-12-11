@@ -19,8 +19,136 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-11T00:09:34+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "commuter",
+        "channel": "search",
+        "clicked_ids": [
+          10059
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "e115023fee6d",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "e115023fee6d",
+            "email": "hermione.granger.search-2026-12-11-11@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e115023fee6d",
+            "url": "https://awesome-store-demo.com/category/bags",
+            "category": "301"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e115023fee6d",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=aster+works+market+oat+canvas+tote"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "e115023fee6d",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "aster works market oat canvas tote"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e115023fee6d",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=market+oat+canvas+tote"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "e115023fee6d",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "market oat canvas tote"
+          },
+          {
+            "api": "log/click",
+            "visitor": "e115023fee6d",
+            "product": 10059,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e115023fee6d",
+            "url": "https://awesome-store-demo.com/product/market-oat-canvas-tote-10059",
+            "product": "10059"
+          },
+          {
+            "api": "log/product",
+            "visitor": "e115023fee6d",
+            "product": "10059"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "e115023fee6d",
+            "email": "hermione.granger.search-2026-12-11-11@example.com",
+            "products": [
+              {
+                "id": 10059,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e115023fee6d",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-11T04:27:11.519203+01:00"
     },
     {
       "id": "demo-2026-12-11-0153",
@@ -31,7 +159,27 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-11T00:11:13+01:00",
-      "status": "in_progress"
+      "status": "needs_review",
+      "attempt_events": [
+        {
+          "api": "log/pageview",
+          "visitor": "d2ee2010da55",
+          "url": "https://olzen90.github.io/awesomestoredemo/"
+        },
+        {
+          "api": "log/email",
+          "visitor": "d2ee2010da55",
+          "email": "jeanluc.picard.chat-39@example.com"
+        },
+        {
+          "api": "log/pageview",
+          "visitor": "d2ee2010da55",
+          "url": "https://awesome-store-demo.com/category/camp-picnic",
+          "category": "701"
+        }
+      ],
+      "error": "Chat did not create a conversation",
+      "processed_at": "2026-12-11T04:27:11.519203+01:00"
     },
     {
       "id": "demo-2026-12-11-0036",
@@ -42,7 +190,80 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-11T03:08:37+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10038
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "23593ae938c7",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "23593ae938c7",
+            "email": "neo.recommendations-84@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "23593ae938c7",
+            "url": "https://awesome-store-demo.com/category/everyday-shoes",
+            "category": "201"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 201,
+            "visitor": "23593ae938c7",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "23593ae938c7",
+            "product": 10038,
+            "n": 3,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "23593ae938c7",
+            "url": "https://awesome-store-demo.com/product/mesh-black-runner-10038",
+            "product": "10038"
+          },
+          {
+            "api": "log/product",
+            "visitor": "23593ae938c7",
+            "product": "10038"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "23593ae938c7",
+            "email": "neo.recommendations-84@example.com",
+            "products": [
+              {
+                "id": 10038,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "23593ae938c7",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-11T04:27:11.519203+01:00"
     },
     {
       "id": "demo-2026-12-11-0244",
@@ -53,7 +274,103 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-11T04:03:16+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "thoughtful-gift",
+        "channel": "search",
+        "clicked_ids": [
+          10462
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "b13473b73586",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "b13473b73586",
+            "email": "hermione.granger.search-2026-12-11-244@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "b13473b73586",
+            "url": "https://awesome-store-demo.com/category/gifts-under-50",
+            "category": "801"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "b13473b73586",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=blue+long+slide+cobalt+matchbox"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "b13473b73586",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "blue long slide cobalt matchbox"
+          },
+          {
+            "api": "log/click",
+            "visitor": "b13473b73586",
+            "product": 10462,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "b13473b73586",
+            "url": "https://awesome-store-demo.com/product/long-slide-cobalt-matchbox-10462",
+            "product": "10462"
+          },
+          {
+            "api": "log/product",
+            "visitor": "b13473b73586",
+            "product": "10462"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "b13473b73586",
+            "email": "hermione.granger.search-2026-12-11-244@example.com",
+            "products": [
+              {
+                "id": 10462,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "b13473b73586",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-11T04:27:11.519203+01:00"
     },
     {
       "id": "demo-2026-12-11-search-0020",
@@ -64,8 +381,115 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-11T04:06:15+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "weekend-traveller",
+        "channel": "search",
+        "clicked_ids": [
+          10202
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "7805dd8b67f1",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "7805dd8b67f1",
+            "email": "hermione.granger.search-2026-12-11-20@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "7805dd8b67f1",
+            "url": "https://awesome-store-demo.com/category/travel-accessories",
+            "category": "302"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "7805dd8b67f1",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "suitcase"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "7805dd8b67f1",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=orange+easy+carry+coral+packing+cube"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "7805dd8b67f1",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "orange easy carry coral packing cube"
+          },
+          {
+            "api": "log/click",
+            "visitor": "7805dd8b67f1",
+            "product": 10202,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "7805dd8b67f1",
+            "url": "https://awesome-store-demo.com/product/easy-carry-coral-packing-cube-10202",
+            "product": "10202"
+          },
+          {
+            "api": "log/product",
+            "visitor": "7805dd8b67f1",
+            "product": "10202"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-11T04:27:11.519203+01:00"
     },
     {
       "id": "demo-2026-12-11-0010",
@@ -76,7 +500,155 @@
       "mode": "mixed",
       "channel": "recommendations",
       "scheduled_at": "2026-12-11T04:09:13+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "thoughtful-gift",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10271
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "a3e86842e114",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "a3e86842e114",
+            "email": "jeanluc.picard.recommendations-2026-12-11-10@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a3e86842e114",
+            "url": "https://awesome-store-demo.com/category/lighting-objects",
+            "category": "403"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 403,
+            "visitor": "a3e86842e114",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "a3e86842e114",
+            "product": 10271,
+            "n": 10,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a3e86842e114",
+            "url": "https://awesome-store-demo.com/product/ring-brass-candle-holder-10271",
+            "product": "10271"
+          },
+          {
+            "api": "log/product",
+            "visitor": "a3e86842e114",
+            "product": "10271"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "a3e86842e114",
+            "email": "jeanluc.picard.recommendations-2026-12-11-10@example.com",
+            "products": [
+              {
+                "id": 10271,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a3e86842e114",
+            "url": "https://awesome-store-demo.com/product/stripe-cream-matchbox-10185",
+            "product": "10185"
+          },
+          {
+            "api": "log/product",
+            "visitor": "a3e86842e114",
+            "product": "10185"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "a3e86842e114",
+            "email": "jeanluc.picard.recommendations-2026-12-11-10@example.com",
+            "products": [
+              {
+                "id": 10271,
+                "quantity": 1
+              },
+              {
+                "id": 10185,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a3e86842e114",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          },
+          {
+            "api": "log/sale",
+            "sale": "demo-2026-12-11-0010",
+            "visitor": "a3e86842e114",
+            "customer": "demo-recommendations-2026-12-11-10",
+            "email": "jeanluc.picard.recommendations-2026-12-11-10@example.com",
+            "products": [
+              {
+                "id": 10271,
+                "price": 89,
+                "quantity": 1
+              },
+              {
+                "id": 10185,
+                "price": 46,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "a3e86842e114",
+            "email": "jeanluc.picard.recommendations-2026-12-11-10@example.com",
+            "products": []
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a3e86842e114",
+            "url": "https://olzen90.github.io/awesomestoredemo/checkout/success/"
+          }
+        ],
+        "sale": {
+          "sale": "demo-2026-12-11-0010",
+          "visitor": "a3e86842e114",
+          "customer": "demo-recommendations-2026-12-11-10",
+          "email": "jeanluc.picard.recommendations-2026-12-11-10@example.com",
+          "products": [
+            {
+              "id": 10271,
+              "price": 89,
+              "quantity": 1
+            },
+            {
+              "id": 10185,
+              "price": 46,
+              "quantity": 1
+            }
+          ]
+        },
+        "revenue": 135.0,
+        "estimated_profit": 75.08
+      },
+      "processed_at": "2026-12-11T04:27:11.519203+01:00"
     },
     {
       "id": "demo-2026-12-11-0195",
