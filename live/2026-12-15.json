@@ -19,7 +19,98 @@
       "mode": "organic",
       "channel": "organic",
       "scheduled_at": "2026-12-15T00:15:55+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "organic",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "2ee620776da3",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "2ee620776da3",
+            "email": "frodo.baggins.organic-2026-12-15-45@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "2ee620776da3",
+            "url": "https://awesome-store-demo.com/category/bags",
+            "category": "301"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "2ee620776da3",
+            "url": "https://awesome-store-demo.com/product/transit-navy-textile-tote-10066",
+            "product": "10066"
+          },
+          {
+            "api": "log/product",
+            "visitor": "2ee620776da3",
+            "product": "10066"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "2ee620776da3",
+            "email": "frodo.baggins.organic-2026-12-15-45@example.com",
+            "products": [
+              {
+                "id": 10066,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "2ee620776da3",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          },
+          {
+            "api": "log/sale",
+            "sale": "demo-2026-12-15-0045",
+            "visitor": "2ee620776da3",
+            "customer": "demo-organic-2026-12-15-45",
+            "email": "frodo.baggins.organic-2026-12-15-45@example.com",
+            "products": [
+              {
+                "id": 10066,
+                "price": 120,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "2ee620776da3",
+            "email": "frodo.baggins.organic-2026-12-15-45@example.com",
+            "products": []
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "2ee620776da3",
+            "url": "https://olzen90.github.io/awesomestoredemo/checkout/success/"
+          }
+        ],
+        "sale": {
+          "sale": "demo-2026-12-15-0045",
+          "visitor": "2ee620776da3",
+          "customer": "demo-organic-2026-12-15-45",
+          "email": "frodo.baggins.organic-2026-12-15-45@example.com",
+          "products": [
+            {
+              "id": 10066,
+              "price": 120,
+              "quantity": 1
+            }
+          ]
+        },
+        "revenue": 120.0,
+        "estimated_profit": 54.0
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0180",
@@ -30,7 +121,87 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T01:07:26+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "search",
+        "clicked_ids": [
+          10029
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "eb9b5af2284a",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "eb9b5af2284a",
+            "email": "tony.stark.search-79@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "eb9b5af2284a",
+            "url": "https://awesome-store-demo.com/category/bottoms",
+            "category": "103"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "eb9b5af2284a",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=blue+pleat+navy+trousers"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "eb9b5af2284a",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "blue pleat navy trousers"
+          },
+          {
+            "api": "log/click",
+            "visitor": "eb9b5af2284a",
+            "product": 10029,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "eb9b5af2284a",
+            "url": "https://awesome-store-demo.com/product/pleat-navy-trousers-10029",
+            "product": "10029"
+          },
+          {
+            "api": "log/product",
+            "visitor": "eb9b5af2284a",
+            "product": "10029"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-search-0021",
@@ -41,8 +212,65 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T02:01:58+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "focused-workday",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "8ecc68f2f036",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "8ecc68f2f036",
+            "email": "ellen.ripley.search-2026-12-15-21@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "8ecc68f2f036",
+            "url": "https://awesome-store-demo.com/category/power-audio",
+            "category": "502"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "8ecc68f2f036",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=lumen+curved+cradle+cream+charging+stand"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "8ecc68f2f036",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "lumen curved cradle cream charging stand"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-search-0080",
@@ -53,8 +281,97 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T02:04:21+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "thoughtful-gift",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "a00b5dc2737e",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "a00b5dc2737e",
+            "email": "frodo.baggins.search-2026-12-15-80@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a00b5dc2737e",
+            "url": "https://awesome-store-demo.com/category/kitchen-table",
+            "category": "401"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a00b5dc2737e",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=stillroom+stacked+ochre+ceramic+carafe"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "a00b5dc2737e",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "stillroom stacked ochre ceramic carafe"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "a00b5dc2737e",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=stacked+ochre+ceramic+carafe"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "a00b5dc2737e",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "stacked ochre ceramic carafe"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0081",
@@ -65,7 +382,64 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-15T02:12:53+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "focused-workday",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10324
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "9c84f01c7ca9",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "9c84f01c7ca9",
+            "email": "hermione.granger.recommendations-13@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "9c84f01c7ca9",
+            "url": "https://awesome-store-demo.com/category/power-audio",
+            "category": "502"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 502,
+            "visitor": "9c84f01c7ca9",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "9c84f01c7ca9",
+            "product": 10324,
+            "n": 8,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "9c84f01c7ca9",
+            "url": "https://awesome-store-demo.com/product/angled-cone-blue-speaker-10324",
+            "product": "10324"
+          },
+          {
+            "api": "log/product",
+            "visitor": "9c84f01c7ca9",
+            "product": "10324"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0236",
@@ -76,7 +450,80 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-15T02:14:41+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10022
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "144f9ff75cb8",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "144f9ff75cb8",
+            "email": "leia.organa.recommendations-2026-12-15-236@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "144f9ff75cb8",
+            "url": "https://awesome-store-demo.com/category/tops",
+            "category": "102"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 102,
+            "visitor": "144f9ff75cb8",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "144f9ff75cb8",
+            "product": 10022,
+            "n": 3,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "144f9ff75cb8",
+            "url": "https://awesome-store-demo.com/product/form-coral-t-shirt-10022",
+            "product": "10022"
+          },
+          {
+            "api": "log/product",
+            "visitor": "144f9ff75cb8",
+            "product": "10022"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "144f9ff75cb8",
+            "email": "leia.organa.recommendations-2026-12-15-236@example.com",
+            "products": [
+              {
+                "id": 10022,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "144f9ff75cb8",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0145",
@@ -87,7 +534,181 @@
       "mode": "clerk",
       "channel": "recommendations",
       "scheduled_at": "2026-12-15T03:00:26+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10042,
+          10038
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "6451dc737852",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "6451dc737852",
+            "email": "hermione.granger.recommendations-2026-12-15-145@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6451dc737852",
+            "url": "https://awesome-store-demo.com/category/everyday-shoes",
+            "category": "201"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 201,
+            "visitor": "6451dc737852",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "6451dc737852",
+            "product": 10042,
+            "n": 3,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6451dc737852",
+            "url": "https://awesome-store-demo.com/product/pace-black-runner-10042",
+            "product": "10042"
+          },
+          {
+            "api": "log/product",
+            "visitor": "6451dc737852",
+            "product": "10042"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "6451dc737852",
+            "email": "hermione.granger.recommendations-2026-12-15-145@example.com",
+            "products": [
+              {
+                "id": 10042,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "6451dc737852",
+            "product": 10038,
+            "n": 4,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6451dc737852",
+            "url": "https://awesome-store-demo.com/product/mesh-black-runner-10038",
+            "product": "10038"
+          },
+          {
+            "api": "log/product",
+            "visitor": "6451dc737852",
+            "product": "10038"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "6451dc737852",
+            "email": "hermione.granger.recommendations-2026-12-15-145@example.com",
+            "products": [
+              {
+                "id": 10042,
+                "quantity": 1
+              },
+              {
+                "id": 10038,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "6451dc737852",
+            "email": "hermione.granger.recommendations-2026-12-15-145@example.com",
+            "products": [
+              {
+                "id": 10042,
+                "quantity": 1
+              },
+              {
+                "id": 10038,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6451dc737852",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          },
+          {
+            "api": "log/sale",
+            "sale": "demo-2026-12-15-0145",
+            "visitor": "6451dc737852",
+            "customer": "demo-recommendations-2026-12-15-145",
+            "email": "hermione.granger.recommendations-2026-12-15-145@example.com",
+            "products": [
+              {
+                "id": 10042,
+                "price": 63,
+                "quantity": 1
+              },
+              {
+                "id": 10038,
+                "price": 72,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "6451dc737852",
+            "email": "hermione.granger.recommendations-2026-12-15-145@example.com",
+            "products": []
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "6451dc737852",
+            "url": "https://olzen90.github.io/awesomestoredemo/checkout/success/"
+          }
+        ],
+        "sale": {
+          "sale": "demo-2026-12-15-0145",
+          "visitor": "6451dc737852",
+          "customer": "demo-recommendations-2026-12-15-145",
+          "email": "hermione.granger.recommendations-2026-12-15-145@example.com",
+          "products": [
+            {
+              "id": 10042,
+              "price": 63,
+              "quantity": 1
+            },
+            {
+              "id": 10038,
+              "price": 72,
+              "quantity": 1
+            }
+          ]
+        },
+        "revenue": 135.0,
+        "estimated_profit": 71.55
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0228",
@@ -98,7 +719,80 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-15T03:11:32+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "home-host",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10237
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "831ad1ba3ba4",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "831ad1ba3ba4",
+            "email": "hermione.granger.recommendations-2026-12-15-228@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "831ad1ba3ba4",
+            "url": "https://awesome-store-demo.com/category/soft-goods",
+            "category": "402"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 402,
+            "visitor": "831ad1ba3ba4",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "831ad1ba3ba4",
+            "product": 10237,
+            "n": 4,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "831ad1ba3ba4",
+            "url": "https://awesome-store-demo.com/product/drape-oat-throw-blanket-10237",
+            "product": "10237"
+          },
+          {
+            "api": "log/product",
+            "visitor": "831ad1ba3ba4",
+            "product": "10237"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "831ad1ba3ba4",
+            "email": "hermione.granger.recommendations-2026-12-15-228@example.com",
+            "products": [
+              {
+                "id": 10237,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "831ad1ba3ba4",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0130",
@@ -109,7 +803,27 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-15T03:14:17+01:00",
-      "status": "in_progress"
+      "status": "needs_review",
+      "attempt_events": [
+        {
+          "api": "log/pageview",
+          "visitor": "10ebe93710fc",
+          "url": "https://olzen90.github.io/awesomestoredemo/"
+        },
+        {
+          "api": "log/email",
+          "visitor": "10ebe93710fc",
+          "email": "luke.skywalker.email-37@example.com"
+        },
+        {
+          "api": "log/pageview",
+          "visitor": "10ebe93710fc",
+          "url": "https://awesome-store-demo.com/category/kitchen-table",
+          "category": "401"
+        }
+      ],
+      "error": "Email click did not return a tracking redirect",
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-search-0067",
@@ -120,8 +834,65 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T03:14:18+01:00",
-      "status": "in_progress",
-      "search_volume": true
+      "status": "completed",
+      "search_volume": true,
+      "outcome": {
+        "profile": "wardrobe-refresh",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "2edbcc3f3885",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "2edbcc3f3885",
+            "email": "frodo.baggins.search-2026-12-15-67@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "2edbcc3f3885",
+            "url": "https://awesome-store-demo.com/category/shirts-layers",
+            "category": "101"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "2edbcc3f3885",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=green+field+olive+crewneck+sweatshirt"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "2edbcc3f3885",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "green field olive crewneck sweatshirt"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0118",
@@ -132,7 +903,27 @@
       "mode": "browse",
       "channel": "chat",
       "scheduled_at": "2026-12-15T03:15:02+01:00",
-      "status": "in_progress"
+      "status": "needs_review",
+      "attempt_events": [
+        {
+          "api": "log/pageview",
+          "visitor": "6083109f1672",
+          "url": "https://olzen90.github.io/awesomestoredemo/"
+        },
+        {
+          "api": "log/email",
+          "visitor": "6083109f1672",
+          "email": "hermione.granger.chat-8@example.com"
+        },
+        {
+          "api": "log/pageview",
+          "visitor": "6083109f1672",
+          "url": "https://awesome-store-demo.com/category/power-audio",
+          "category": "502"
+        }
+      ],
+      "error": "Chat did not create a conversation",
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0263",
@@ -143,7 +934,27 @@
       "mode": "browse",
       "channel": "email",
       "scheduled_at": "2026-12-15T03:15:34+01:00",
-      "status": "in_progress"
+      "status": "needs_review",
+      "attempt_events": [
+        {
+          "api": "log/pageview",
+          "visitor": "68d135e9b483",
+          "url": "https://olzen90.github.io/awesomestoredemo/"
+        },
+        {
+          "api": "log/email",
+          "visitor": "68d135e9b483",
+          "email": "jeanluc.picard.email-2026-12-15-263@example.com"
+        },
+        {
+          "api": "log/pageview",
+          "visitor": "68d135e9b483",
+          "url": "https://awesome-store-demo.com/category/bath-body",
+          "category": "601"
+        }
+      ],
+      "error": "Email click did not return a tracking redirect",
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0151",
@@ -154,7 +965,96 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T04:07:48+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "home-host",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "281f6c5be162",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "281f6c5be162",
+            "email": "hermione.granger.search-94@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "281f6c5be162",
+            "url": "https://awesome-store-demo.com/category/soft-goods",
+            "category": "402"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "281f6c5be162",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=gray+soft+fringe+charcoal+throw+blanket"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "281f6c5be162",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "gray soft fringe charcoal throw blanket"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "281f6c5be162",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=soft+fringe+charcoal+throw+blanket"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "281f6c5be162",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "soft fringe charcoal throw blanket"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0007",
@@ -165,7 +1065,64 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-15T05:07:11+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10004
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "9af1339250aa",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "9af1339250aa",
+            "email": "neo.recommendations-2026-12-15-7@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "9af1339250aa",
+            "url": "https://awesome-store-demo.com/category/bags",
+            "category": "301"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 301,
+            "visitor": "9af1339250aa",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "9af1339250aa",
+            "product": 10004,
+            "n": 4,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "9af1339250aa",
+            "url": "https://awesome-store-demo.com/product/contrast-handle-olive-canvas-tote-10004",
+            "product": "10004"
+          },
+          {
+            "api": "log/product",
+            "visitor": "9af1339250aa",
+            "product": "10004"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0149",
@@ -176,7 +1133,119 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T05:09:26+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "focused-workday",
+        "channel": "search",
+        "clicked_ids": [
+          10115
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "e3b755f81e69",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "e3b755f81e69",
+            "email": "leia.organa.search-2026-12-15-149@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e3b755f81e69",
+            "url": "https://awesome-store-demo.com/category/desk-essentials",
+            "category": "501"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e3b755f81e69",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=blue+clothbound+navy+notebook"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "e3b755f81e69",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "blue clothbound navy notebook"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e3b755f81e69",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=clothbound+navy+notebook"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "e3b755f81e69",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "clothbound navy notebook"
+          },
+          {
+            "api": "log/click",
+            "visitor": "e3b755f81e69",
+            "product": 10115,
+            "n": 0,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "e3b755f81e69",
+            "url": "https://awesome-store-demo.com/product/clothbound-navy-notebook-10115",
+            "product": "10115"
+          },
+          {
+            "api": "log/product",
+            "visitor": "e3b755f81e69",
+            "product": "10115"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0048",
@@ -187,7 +1256,80 @@
       "mode": "browse",
       "channel": "recommendations",
       "scheduled_at": "2026-12-15T05:11:52+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "home-host",
+        "channel": "recommendations",
+        "clicked_ids": [
+          10213
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "83f99ffdf283",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "83f99ffdf283",
+            "email": "hermione.granger.recommendations-2026-12-15-48@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "83f99ffdf283",
+            "url": "https://awesome-store-demo.com/category/kitchen-table",
+            "category": "401"
+          },
+          {
+            "api": "recommendations/category/popular",
+            "category": 401,
+            "visitor": "83f99ffdf283",
+            "limit": 12,
+            "labels": [
+              "Category - Popular"
+            ]
+          },
+          {
+            "api": "log/click",
+            "visitor": "83f99ffdf283",
+            "product": 10213,
+            "n": 7,
+            "labels": [
+              "Category - Popular"
+            ],
+            "source_api": "recommendations/category/popular"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "83f99ffdf283",
+            "url": "https://awesome-store-demo.com/product/pebble-cream-ceramic-carafe-10213",
+            "product": "10213"
+          },
+          {
+            "api": "log/product",
+            "visitor": "83f99ffdf283",
+            "product": "10213"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "83f99ffdf283",
+            "email": "hermione.granger.recommendations-2026-12-15-48@example.com",
+            "products": [
+              {
+                "id": 10213,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "83f99ffdf283",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0020",
@@ -198,7 +1340,103 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T05:14:46+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "home-host",
+        "channel": "search",
+        "clicked_ids": [
+          10492
+        ],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "c14f9d820ec7",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "c14f9d820ec7",
+            "email": "jeanluc.picard.search-2026-12-15-20@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "c14f9d820ec7",
+            "url": "https://awesome-store-demo.com/category/kitchen-table",
+            "category": "401"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "c14f9d820ec7",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=morrow+house+wood+serving+board"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "c14f9d820ec7",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "morrow house wood serving board"
+          },
+          {
+            "api": "log/click",
+            "visitor": "c14f9d820ec7",
+            "product": 10492,
+            "n": 8,
+            "labels": [
+              "Omni-search"
+            ],
+            "source_api": "search/omni"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "c14f9d820ec7",
+            "url": "https://awesome-store-demo.com/product/soft-rectangle-brown-wood-serving-board-10492",
+            "product": "10492"
+          },
+          {
+            "api": "log/product",
+            "visitor": "c14f9d820ec7",
+            "product": "10492"
+          },
+          {
+            "api": "log/cart/update",
+            "visitor": "c14f9d820ec7",
+            "email": "jeanluc.picard.search-2026-12-15-20@example.com",
+            "products": [
+              {
+                "id": 10492,
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "c14f9d820ec7",
+            "url": "https://olzen90.github.io/awesomestoredemo/cart/"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0167",
@@ -209,7 +1447,96 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T06:02:24+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "26bd5639b553",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "26bd5639b553",
+            "email": "frodo.baggins.search-2026-12-15-167@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "26bd5639b553",
+            "url": "https://awesome-store-demo.com/category/everyday-shoes",
+            "category": "201"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "26bd5639b553",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=black+slip-on"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "26bd5639b553",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "black slip-on"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "26bd5639b553",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=slip-on"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "26bd5639b553",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "slip-on"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0139",
@@ -220,7 +1547,64 @@
       "mode": "browse",
       "channel": "search",
       "scheduled_at": "2026-12-15T06:05:16+01:00",
-      "status": "in_progress"
+      "status": "completed",
+      "outcome": {
+        "profile": "commuter",
+        "channel": "search",
+        "clicked_ids": [],
+        "events": [
+          {
+            "api": "log/pageview",
+            "visitor": "5aed082ab009",
+            "url": "https://olzen90.github.io/awesomestoredemo/"
+          },
+          {
+            "api": "log/email",
+            "visitor": "5aed082ab009",
+            "email": "tony.stark.search-24@example.com"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "5aed082ab009",
+            "url": "https://awesome-store-demo.com/category/everyday-shoes",
+            "category": "201"
+          },
+          {
+            "api": "log/pageview",
+            "visitor": "5aed082ab009",
+            "url": "https://olzen90.github.io/awesomestoredemo/search?q=green+mesh+sage+runner"
+          },
+          {
+            "api": "search/omni",
+            "content": "omni-search",
+            "searches": {
+              "products": {
+                "index": "products",
+                "limit": 12,
+                "facets": [
+                  "brand",
+                  "color"
+                ]
+              },
+              "categories": {
+                "index": "categories",
+                "limit": 3
+              },
+              "pages": {
+                "index": "pages",
+                "limit": 3
+              }
+            },
+            "visitor": "5aed082ab009",
+            "labels": [
+              "Omni-search"
+            ],
+            "query": "green mesh sage runner"
+          }
+        ],
+        "sale": null
+      },
+      "processed_at": "2026-12-15T06:07:06.941060+01:00"
     },
     {
       "id": "demo-2026-12-15-0241",
